@@ -1,0 +1,599 @@
+﻿Listado de rutas de carpetas para el volumen Archivos
+El número de serie del volumen es 6AF9-483E
+E:.: OS.Tests.csproj
+|   
++---Application: Current.cs, GlobalUsings.cs, OS.Application.csproj
+|   |   
+|   +---bin
+|   |   +---ClinicOS_Comercial: \---net8.0, OS.Application.deps.json, OS.Application.dll, OS.Application.pdb, OS.Domain.dll, OS.Domain.pdb
+|   |   |           
+|   |   +---ClinicOS_Demo_ES: \---net8.0, OS.Application.deps.json, OS.Application.dll, OS.Application.pdb, OS.Domain.dll, OS.Domain.pdb
+|   |   |           
+|   |   +---ClinicOS_Developer: \---net8.0, OS.Application.deps.json, OS.Application.dll, OS.Application.pdb, OS.Domain.dll, OS.Domain.pdb
+|   |   |           
+|   |   +---Debug: \---net8.0
+|   |   \---Release: \---net8.0, OS.Application.deps.json, OS.Application.dll, OS.Application.pdb, OS.Domain.dll, OS.Domain.pdb
+|   |           |   
+|   |           \---LatoFont
+|   +---DTOs: AuditLogDto.cs, AuthDto.cs, CreateDoctorTitleDto.cs, CreateModuleDto.cs, CreatePatientDto.cs, CreateSpecialtyDto.cs, CreateStockMovementDto.cs, CreateUserRegistrationDto.cs, DoctorTitleDto.cs, HwidLimitValidationResult.cs, InvoiceStatus.cs, LimitProximityLevel.cs, MedicalRecordDto.cs, ModuleConfigurationDto.cs, OrderAlertDto.cs, PagedResult.cs, PatientDto.cs, ProductDto.cs, SecurityQuestionDto.cs, SpecialtyDto.cs, UpdatePatientDto.cs, UserDto.cs, UserRegistrationResultDto.cs
+|   |       
+|   +---Enums: Gender.cs
+|   |       
+|   +---Interfaces: IAdminModuleGuard.cs, IAppointmentService.cs, IAuditService.cs, IAuthorizedPersonnelService.cs, IAuthService.cs, IClinicalAlertService.cs, IClinicalDashboardService.cs, IClinicalEncounterService.cs, IClinicalRiskEngine.cs, IClinicalRuleService.cs, IClinicalSignatureService.cs, IComplianceEvidenceService.cs, IComplianceManager.cs, IDataImportService.cs, IDeviceLifecycleService.cs, IEquipmentAuthorizationService.cs, IExecutiveDashboardService.cs, IFinancialService.cs, IHistoricalRetentionService.cs, IImagingOrderService.cs, IImmutableAuditService.cs, IInteroperabilityAdminService.cs, IInteroperabilityGateway.cs, ILabOrderService.cs, ILicenseApprovalService.cs, ILicenseReceptionService.cs, ILicenseValidationService.cs, IMigrationProfileCatalog.cs, IMigrationTraceabilityService.cs, IModuleManagementService.cs, IOrderAlertService.cs, IOrganizationSettingsService.cs, IOutcomeTrackingService.cs, IPatientChartService.cs, IPatientEngagementService.cs, IPatientService.cs, IPatientTimelineService.cs, IPharmacyService.cs, IPreventiveFollowUpService.cs, IPrivacyNoticeAcceptanceService.cs, IPrivacyRightsService.cs, IProductService.cs, IReadOnlyModeService.cs, IRecoveryValidationService.cs, IRepository.cs, ISecondaryNodeAuthenticationService.cs, ISpecialtyMarketplaceService.cs, ISpecialtyService.cs, ISurgicalSchedulingService.cs, ISystemClockMonitor.cs, ITerminologyRepository.cs, ITimeTamperingDetectionService.cs, ITransaction.cs, IUnitOfWork.cs, IUserRegistrationService.cs, IUserService.cs, IWarehouseService.cs
+|   |       
+|   +---Mappers
+|   |   \---Legacy: LegacyMapper.cs
+|   |           
+|   +---Mappings: MappingProfile.cs
+|   |       
+|   +---obj: OS.Application.csproj.nuget.dgspec.json, OS.Application.csproj.nuget.g.props, OS.Application.csproj.nuget.g.targets, project.assets.json, project.nuget.cache
+|   |   |   
+|   |   +---ClinicOS_Comercial: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Appli.BE64516B.Up2Date, OS.Application.AssemblyInfo.cs, OS.Application.AssemblyInfoInputs.cache, OS.Application.assets.cache, OS.Application.csproj.AssemblyReference.cache, OS.Application.csproj.CoreCompileInputs.cache, OS.Application.csproj.FileListAbsolute.txt, OS.Application.dll, OS.Application.GeneratedMSBuildEditorConfig.editorconfig, OS.Application.pdb
+|   |   |       |   
+|   |   |       +---ref: OS.Application.dll
+|   |   |       |       
+|   |   |       \---refint: OS.Application.dll
+|   |   |               
+|   |   +---ClinicOS_Demo_ES: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Appli.BE64516B.Up2Date, OS.Application.AssemblyInfo.cs, OS.Application.AssemblyInfoInputs.cache, OS.Application.assets.cache, OS.Application.csproj.AssemblyReference.cache, OS.Application.csproj.CoreCompileInputs.cache, OS.Application.csproj.FileListAbsolute.txt, OS.Application.dll, OS.Application.GeneratedMSBuildEditorConfig.editorconfig, OS.Application.pdb
+|   |   |       |   
+|   |   |       +---ref: OS.Application.dll
+|   |   |       |       
+|   |   |       \---refint: OS.Application.dll
+|   |   |               
+|   |   +---ClinicOS_Developer: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Appli.BE64516B.Up2Date, OS.Application.AssemblyInfo.cs, OS.Application.AssemblyInfoInputs.cache, OS.Application.assets.cache, OS.Application.csproj.AssemblyReference.cache, OS.Application.csproj.CoreCompileInputs.cache, OS.Application.csproj.FileListAbsolute.txt, OS.Application.dll, OS.Application.GeneratedMSBuildEditorConfig.editorconfig, OS.Application.pdb
+|   |   |       |   
+|   |   |       +---ref: OS.Application.dll
+|   |   |       |       
+|   |   |       \---refint: OS.Application.dll
+|   |   |               
+|   |   +---Debug: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Application.AssemblyInfo.cs, OS.Application.AssemblyInfoInputs.cache, OS.Application.assets.cache, OS.Application.csproj.AssemblyReference.cache, OS.Application.csproj.FileListAbsolute.txt, OS.Application.GeneratedMSBuildEditorConfig.editorconfig
+|   |   |       |   
+|   |   |       +---ref
+|   |   |       \---refint
+|   |   \---Release: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Appli.BE64516B.Up2Date, OS.Application.AssemblyInfo.cs, OS.Application.AssemblyInfoInputs.cache, OS.Application.assets.cache, OS.Application.csproj.AssemblyReference.cache, OS.Application.csproj.CoreCompileInputs.cache, OS.Application.csproj.FileListAbsolute.txt, OS.Application.dll, OS.Application.GeneratedMSBuildEditorConfig.editorconfig, OS.Application.pdb
+|   |           |   
+|   |           +---ref: OS.Application.dll
+|   |           |       
+|   |           \---refint: OS.Application.dll
+|   |                   
+|   +---Services: AuthService.cs, PatientService.cs, PrivacyNoticeAcceptanceService.cs, PrivacyRightsService.cs, ProductService.cs, UserService.cs
+|   |       
+|   \---Validators: PatientValidator.cs, ProductValidator.cs, UserValidator.cs
+|       |   
+|       \---Legacy: ImportValidator.cs
+|               
++---Domain: GlobalUsings.cs, OS.Domain.csproj
+|   |   
+|   +---bin
+|   |   +---ClinicOS_Comercial: \---net8.0, OS.Domain.deps.json, OS.Domain.dll, OS.Domain.pdb
+|   |   |           
+|   |   +---ClinicOS_Demo_ES: \---net8.0, OS.Domain.deps.json, OS.Domain.dll, OS.Domain.pdb
+|   |   |           
+|   |   +---ClinicOS_Developer: \---net8.0, OS.Domain.deps.json, OS.Domain.dll, OS.Domain.pdb
+|   |   |           
+|   |   +---Debug: \---net8.0
+|   |   \---Release: \---net8.0, OS.Domain.deps.json, OS.Domain.dll, OS.Domain.pdb
+|   |               
+|   +---Common: AggregateRoot.cs, ValueObject.cs
+|   |       
+|   +---Entities: AccessAuditRecord.cs, AccessLog.cs, AccountReceivable.cs, AdminRegistration.cs, ArcoRequest.cs, AuditBlockchain.cs, AuditLog.cs, AuthorizedEquipment.cs, AuthorizedPersonnel.cs, CashTransaction.cs, ClinicalDecisionSupportEntities.cs, ClinicalEncounter.cs, ClinicalRiskScore.cs, ClinicalTemplate.cs, ClinicalTemplateDefinition.cs, ComplianceSettings.cs, ConsentRecord.cs, ConsultorioBilling.cs, DeviceHistory.cs, EmergencyVisit.cs, EncounterExtension.cs, FAQ.cs, Financial.cs, HardwareBinding.cs, HelpArticle.cs, HistoricalRecordSeparation.cs, ImagingDicomReference.cs, ImagingOrder.cs, ImagingOrderStudy.cs, ImagingResult.cs, ImagingStudy.cs, ImmutableAuditLog.cs, InpatientAdmission.cs, Invoice.cs, LabOrder.cs, LabOrderAttachment.cs, LabOrderTest.cs, LabResult.cs, LabTest.cs, License.cs, LicenseDistribution.cs, LicenseInfo.cs, LoginAttempt.cs, MedicalEntities.cs, MedicationDosageTable.cs, MedicationInventory.cs, ModuleConfiguration.cs, OmsSafetyChecklist.cs, OrderAlert.cs, OrderTag.cs, OrderWorkflow.cs, OrganizationSettings.cs, OutcomeMeasure.cs, OutcomeSeries.cs, PasswordHistory.cs, Patient.cs, PatientChart.cs, PatientConsent.cs, PatientNotification.cs, PatientOutcome.cs, PatientReminder.cs, PatientRiskAssessment.cs, PatientTask.cs, Permission.cs, Pharmacy.cs, PrintAuditRecord.cs, PrintJob.cs, PrivacyNoticeAcceptance.cs, Product.cs, ProfessionalLicense.cs, PurchaseOrder.cs, ReceptionRecord.cs, ResourceAllocation.cs, Role.cs, RolePermission.cs, SecurityQuestion.cs, ServiceCatalog.cs, Specialty.cs, SpecialtyPackage.cs, SpecialtyProfile.cs, Surgery.cs, SurgerySchedule.cs, SurgeryScheduleProcedure.cs, SurgeryScheduleTeamMember.cs, SurgicalWorkflowStatus.cs, User.cs, UserPreferences.cs, UserRole.cs, UserSession.cs, Warehouse.cs
+|   |   |   
+|   |   \---EncounterExtensions: SurgicalExtension.cs
+|   |           
+|   +---Enums: AccountReceivableStatus.cs, ActivationStatus.cs, DeviceStatus.cs, DispensationStatus.cs, Gender.cs, InvoiceStatus.cs, LicenseExpiryState.cs, PaymentMethod.cs, PaymentStatus.cs, ProductCategory.cs, PurchaseOrderStatus.cs, SystemMode.cs
+|   |       
+|   +---Exceptions: DomainException.cs
+|   |       
+|   +---Interfaces: IAnonymizationService.cs, IAuditService.cs, IEncryptionService.cs, IHardwareIdentifier.cs, ILicenseService.cs, IRepository.cs, IRuntimeAccessPolicy.cs, IUnitOfWork.cs
+|   |       
+|   +---Interoperability: DicomStudyReference.cs, InteropEndpointConfiguration.cs, InteropMessageEnvelope.cs, InteropProtocols.cs
+|   |       
+|   +---License
+|   +---Migration: MigrationJobRun.cs
+|   |       
+|   +---obj: OS.Domain.csproj.nuget.dgspec.json, OS.Domain.csproj.nuget.g.props, OS.Domain.csproj.nuget.g.targets, project.assets.json, project.nuget.cache
+|   |   |   
+|   |   +---ClinicOS_Comercial: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Domain.AssemblyInfo.cs, OS.Domain.AssemblyInfoInputs.cache, OS.Domain.assets.cache, OS.Domain.csproj.CoreCompileInputs.cache, OS.Domain.csproj.FileListAbsolute.txt, OS.Domain.dll, OS.Domain.GeneratedMSBuildEditorConfig.editorconfig, OS.Domain.pdb
+|   |   |       |   
+|   |   |       +---ref: OS.Domain.dll
+|   |   |       |       
+|   |   |       \---refint: OS.Domain.dll
+|   |   |               
+|   |   +---ClinicOS_Demo_ES: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Domain.AssemblyInfo.cs, OS.Domain.AssemblyInfoInputs.cache, OS.Domain.assets.cache, OS.Domain.csproj.CoreCompileInputs.cache, OS.Domain.csproj.FileListAbsolute.txt, OS.Domain.dll, OS.Domain.GeneratedMSBuildEditorConfig.editorconfig, OS.Domain.pdb
+|   |   |       |   
+|   |   |       +---ref: OS.Domain.dll
+|   |   |       |       
+|   |   |       \---refint: OS.Domain.dll
+|   |   |               
+|   |   +---ClinicOS_Developer: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Domain.AssemblyInfo.cs, OS.Domain.AssemblyInfoInputs.cache, OS.Domain.assets.cache, OS.Domain.csproj.CoreCompileInputs.cache, OS.Domain.csproj.FileListAbsolute.txt, OS.Domain.dll, OS.Domain.GeneratedMSBuildEditorConfig.editorconfig, OS.Domain.pdb
+|   |   |       |   
+|   |   |       +---ref: OS.Domain.dll
+|   |   |       |       
+|   |   |       \---refint: OS.Domain.dll
+|   |   |               
+|   |   +---Debug: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Domain.AssemblyInfo.cs, OS.Domain.AssemblyInfoInputs.cache, OS.Domain.assets.cache, OS.Domain.csproj.FileListAbsolute.txt, OS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+|   |   |       |   
+|   |   |       +---ref
+|   |   |       \---refint
+|   |   \---Release: \---net8.0, .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Domain.AssemblyInfo.cs, OS.Domain.AssemblyInfoInputs.cache, OS.Domain.assets.cache, OS.Domain.csproj.CoreCompileInputs.cache, OS.Domain.csproj.FileListAbsolute.txt, OS.Domain.dll, OS.Domain.GeneratedMSBuildEditorConfig.editorconfig, OS.Domain.pdb
+|   |           |   
+|   |           +---ref: OS.Domain.dll
+|   |           |       
+|   |           \---refint: OS.Domain.dll
+|   |                   
+|   +---Terminology: ClinicalTerminologyCode.cs, TerminologySystem.cs
+|   |       
+|   \---ValueObjects: HardwareId.cs
+|           : \---OS.Tests, AuthServiceLoginFlowTests.cs, ClinicalEncounterTemplateTests.cs, ClinicalEncounterTests.cs, ClinicalEncounterValidationTests.cs, DemoModeTests.cs, GlobalUsings.cs, ImmutableAuditServiceTests.cs, LicenseEdgeCaseTests.cs, LicenseOperationalTests.cs, LicenseRealFunctionalTests.cs, LicenseRealValidationTests.cs, LicenseSecurityPhase7Tests.cs, LicenseSecurityTests.cs, MigrationProfileCatalogTests.cs, MigrationTestFactory.cs, Mission04CoreCompletionTests.cs, Mission05ProductizationTests.cs, Mission06DifferentiatorsTests.cs, Mission06HardeningTests.cs, Mission075EnterpriseCompletionTests.cs, Mission07EnterpriseReadinessTests.cs, Mission085GoldenReleaseTests.cs, Mission08ReleaseCandidateTests.cs, NavigationTargetAccessTests.cs, OrderAlertServiceTests.cs, OS.Tests.csproj, PatientChartTests.cs, Phase10InteroperabilityTests.cs, Phase11MigrationTests.cs, PostgresProcessManagerTests.cs, pp.xml, Rc1ReleaseTests.cs, SpecialtyRuntimeEngineTests.cs, SurgicalSchedulingTests.cs
+    |   
+    +---Application
+    +---bin
+    |   +---Debug
+    |   |   \---net8.0-windows: CoverletSourceRootsMapping_OS.Tests
+    |   |       |   
+    |   |       +---cs
+    |   |       +---Database
+    |   |       |   +---bin
+    |   |       |   +---data
+    |   |       |   |   +---base
+    |   |       |   |   |   +---1
+    |   |       |   |   |   +---4
+    |   |       |   |   |   \---5
+    |   |       |   |   +---global
+    |   |       |   |   +---pg_logical
+    |   |       |   |   +---pg_multixact
+    |   |       |   |   |   +---members
+    |   |       |   |   |   \---offsets
+    |   |       |   |   +---pg_subtrans
+    |   |       |   |   +---pg_wal
+    |   |       |   |   \---pg_xact
+    |   |       |   +---doc
+    |   |       |   |   +---extension
+    |   |       |   |   \---postgresql
+    |   |       |   |       \---html
+    |   |       |   +---include
+    |   |       |   |   +---informix
+    |   |       |   |   |   \---esql
+    |   |       |   |   +---internal
+    |   |       |   |   |   \---libpq
+    |   |       |   |   +---libpq
+    |   |       |   |   +---libxml
+    |   |       |   |   +---libxslt
+    |   |       |   |   +---openssl
+    |   |       |   |   +---server
+    |   |       |   |   |   +---access
+    |   |       |   |   |   +---archive
+    |   |       |   |   |   +---backup
+    |   |       |   |   |   +---bootstrap
+    |   |       |   |   |   +---catalog
+    |   |       |   |   |   +---commands
+    |   |       |   |   |   +---common
+    |   |       |   |   |   +---datatype
+    |   |       |   |   |   +---executor
+    |   |       |   |   |   +---extension
+    |   |       |   |   |   |   +---cube
+    |   |       |   |   |   |   +---hstore
+    |   |       |   |   |   |   +---isn
+    |   |       |   |   |   |   +---ltree
+    |   |       |   |   |   |   \---seg
+    |   |       |   |   |   +---fe_utils
+    |   |       |   |   |   +---foreign
+    |   |       |   |   |   +---jit
+    |   |       |   |   |   +---lib
+    |   |       |   |   |   +---libpq
+    |   |       |   |   |   +---mb
+    |   |       |   |   |   +---nodes
+    |   |       |   |   |   +---optimizer
+    |   |       |   |   |   +---parser
+    |   |       |   |   |   +---partitioning
+    |   |       |   |   |   +---pch
+    |   |       |   |   |   +---port
+    |   |       |   |   |   |   +---atomics
+    |   |       |   |   |   |   +---win32
+    |   |       |   |   |   |   |   +---arpa
+    |   |       |   |   |   |   |   +---netinet
+    |   |       |   |   |   |   |   \---sys
+    |   |       |   |   |   |   \---win32_msvc
+    |   |       |   |   |   |       \---sys
+    |   |       |   |   |   +---portability
+    |   |       |   |   |   +---postmaster
+    |   |       |   |   |   +---regex
+    |   |       |   |   |   +---replication
+    |   |       |   |   |   +---rewrite
+    |   |       |   |   |   +---snowball
+    |   |       |   |   |   |   \---libstemmer
+    |   |       |   |   |   +---statistics
+    |   |       |   |   |   +---storage
+    |   |       |   |   |   +---tcop
+    |   |       |   |   |   +---tsearch
+    |   |       |   |   |   |   \---dicts
+    |   |       |   |   |   \---utils
+    |   |       |   |   \---unicode
+    |   |       |   +---lib
+    |   |       |   +---pg_data
+    |   |       |   |   +---base
+    |   |       |   |   |   +---1
+    |   |       |   |   |   +---4
+    |   |       |   |   |   \---5
+    |   |       |   |   +---global
+    |   |       |   |   +---pg_logical
+    |   |       |   |   +---pg_multixact
+    |   |       |   |   |   +---members
+    |   |       |   |   |   \---offsets
+    |   |       |   |   +---pg_stat
+    |   |       |   |   +---pg_subtrans
+    |   |       |   |   +---pg_wal
+    |   |       |   |   \---pg_xact
+    |   |       |   +---share
+    |   |       |   |   +---extension
+    |   |       |   |   +---locale
+    |   |       |   |   |   +---cs
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---de
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---el
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---es
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---fr
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---he
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---id
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---it
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---ja
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---ka
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---ko
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---nb
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---pl
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---pt_BR
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---ro
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---ru
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---sv
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---ta
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---tr
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---uk
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---vi
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   +---zh_CN
+    |   |       |   |   |   |   \---LC_MESSAGES
+    |   |       |   |   |   \---zh_TW
+    |   |       |   |   |       \---LC_MESSAGES
+    |   |       |   |   +---timezone
+    |   |       |   |   |   +---Africa
+    |   |       |   |   |   +---America
+    |   |       |   |   |   |   +---Argentina
+    |   |       |   |   |   |   +---Indiana
+    |   |       |   |   |   |   +---Kentucky
+    |   |       |   |   |   |   \---North_Dakota
+    |   |       |   |   |   +---Antarctica
+    |   |       |   |   |   +---Arctic
+    |   |       |   |   |   +---Asia
+    |   |       |   |   |   +---Atlantic
+    |   |       |   |   |   +---Australia
+    |   |       |   |   |   +---Brazil
+    |   |       |   |   |   +---Canada
+    |   |       |   |   |   +---Chile
+    |   |       |   |   |   +---Etc
+    |   |       |   |   |   +---Europe
+    |   |       |   |   |   +---Indian
+    |   |       |   |   |   +---Mexico
+    |   |       |   |   |   +---Pacific
+    |   |       |   |   |   \---US
+    |   |       |   |   +---timezonesets
+    |   |       |   |   \---tsearch_data
+    |   |       |   +---StackBuilder
+    |   |       |   |   \---share
+    |   |       |   |       \---i18n
+    |   |       |   |           +---de_DE
+    |   |       |   |           +---fr_FR
+    |   |       |   |           +---ja_JP
+    |   |       |   |           +---ru_RU
+    |   |       |   |           +---sv_SE
+    |   |       |   |           +---tr_TR
+    |   |       |   |           \---zh_CN
+    |   |       |   \---symbols
+    |   |       +---de
+    |   |       +---en
+    |   |       +---es
+    |   |       +---fr
+    |   |       +---it
+    |   |       +---ja
+    |   |       +---ko
+    |   |       +---migration-profiles
+    |   |       +---pl
+    |   |       +---pt-BR
+    |   |       +---ru
+    |   |       +---runtimes
+    |   |       |   +---osx
+    |   |       |   |   \---native
+    |   |       |   +---unix
+    |   |       |   |   \---lib: \---net8.0
+    |   |       |   +---win
+    |   |       |   |   \---lib: \---net8.0
+    |   |       |   +---win-arm64
+    |   |       |   |   \---native
+    |   |       |   +---win-x64
+    |   |       |   |   \---native
+    |   |       |   \---win-x86
+    |   |       |       \---native
+    |   |       +---tr
+    |   |       +---zh-Hans
+    |   |       \---zh-Hant
+    |   \---Release
+    |       \---net8.0-windows: appsettings.json, AutoMapper.dll, Avalonia.Base.dll, Avalonia.Controls.dll, Avalonia.DesignerSupport.dll, Avalonia.Dialogs.dll, Avalonia.dll, Avalonia.Markup.dll, Avalonia.Markup.Xaml.dll, Avalonia.Metal.dll, Avalonia.MicroCom.dll, Avalonia.OpenGL.dll, Avalonia.Remote.Protocol.dll, Avalonia.Themes.Fluent.dll, Avalonia.Themes.Simple.dll, Avalonia.Vulkan.dll, BCrypt-Net-Next.dll, Castle.Core.dll, ClosedXML.dll, ClosedXML.Parser.dll, CommunityToolkit.Mvvm.dll, CoverletSourceRootsMapping_OS.Tests, DocumentFormat.OpenXml.dll, DocumentFormat.OpenXml.Framework.dll, ExcelNumberFormat.dll, FluentAssertions.dll, FluentValidation.dll, LottieSharp.dll, MicroCom.Runtime.dll, Microsoft.Bcl.Cryptography.dll, Microsoft.Data.SqlClient.dll, Microsoft.Data.SqlClient.Extensions.Abstractions.dll, Microsoft.Data.SqlClient.Internal.Logging.dll, Microsoft.EntityFrameworkCore.Abstractions.dll, Microsoft.EntityFrameworkCore.dll, Microsoft.EntityFrameworkCore.InMemory.dll, Microsoft.EntityFrameworkCore.Relational.dll, Microsoft.Extensions.Caching.Abstractions.dll, Microsoft.Extensions.Caching.Memory.dll, Microsoft.Extensions.Configuration.Abstractions.dll, Microsoft.Extensions.Configuration.Binder.dll, Microsoft.Extensions.Configuration.dll, Microsoft.Extensions.Configuration.EnvironmentVariables.dll, Microsoft.Extensions.Configuration.FileExtensions.dll, Microsoft.Extensions.Configuration.Json.dll, Microsoft.Extensions.DependencyInjection.Abstractions.dll, Microsoft.Extensions.DependencyInjection.dll, Microsoft.Extensions.FileProviders.Abstractions.dll, Microsoft.Extensions.FileProviders.Physical.dll, Microsoft.Extensions.FileSystemGlobbing.dll, Microsoft.Extensions.Logging.Abstractions.dll, Microsoft.Extensions.Logging.dll, Microsoft.Extensions.Options.ConfigurationExtensions.dll, Microsoft.Extensions.Options.dll, Microsoft.Extensions.Primitives.dll, Microsoft.IdentityModel.Abstractions.dll, Microsoft.IdentityModel.JsonWebTokens.dll, Microsoft.IdentityModel.Logging.dll, Microsoft.IdentityModel.Protocols.dll, Microsoft.IdentityModel.Protocols.OpenIdConnect.dll, Microsoft.IdentityModel.Tokens.dll, Microsoft.SqlServer.Server.dll, Microsoft.TestPlatform.CommunicationUtilities.dll, Microsoft.TestPlatform.CoreUtilities.dll, Microsoft.TestPlatform.CrossPlatEngine.dll, Microsoft.TestPlatform.PlatformAbstractions.dll, Microsoft.TestPlatform.Utilities.dll, Microsoft.VisualStudio.CodeCoverage.Shim.dll, Microsoft.VisualStudio.TestPlatform.Common.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.dll, Microsoft.Xaml.Behaviors.dll, Moq.dll, MySqlConnector.dll, Newtonsoft.Json.dll, Npgsql.dll, Npgsql.EntityFrameworkCore.PostgreSQL.dll, NuGet.Frameworks.dll, OS.Application.dll, OS.Application.pdb, OS.Domain.dll, OS.Domain.pdb, OS.Infrastructure.dll, OS.Infrastructure.pdb, OS.Presentation.deps.json, OS.Presentation.dll, OS.Presentation.exe, OS.Presentation.pdb, OS.Presentation.runtimeconfig.json, OS.Tests.deps.json, OS.Tests.dll, OS.Tests.pdb, OS.Tests.runtimeconfig.json, RBush.dll, Serilog.dll, Serilog.Extensions.Logging.dll, Serilog.Sinks.Debug.dll, Serilog.Sinks.File.dll, SixLabors.Fonts.dll, SkiaSharp.dll, SkiaSharp.SceneGraph.dll, SkiaSharp.Skottie.dll, SkiaSharp.Views.Desktop.Common.dll, SkiaSharp.Views.WPF.dll, System.Configuration.ConfigurationManager.dll, System.Diagnostics.DiagnosticSource.dll, System.Diagnostics.EventLog.dll, System.IdentityModel.Tokens.Jwt.dll, System.IO.Packaging.dll, System.Management.dll, System.Security.Cryptography.Pkcs.dll, testhost.dll, testhost.exe, ThemeManager.dll, Wpf.Ui.dll, Wpf.Ui.Tray.dll, xunit.abstractions.dll, xunit.assert.dll, xunit.core.dll, xunit.execution.dotnet.dll, xunit.runner.reporters.netcoreapp10.dll, xunit.runner.utility.netcoreapp10.dll, xunit.runner.visualstudio.dotnetcore.testadapter.dll
+    |           |   
+    |           +---cs: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---Database
+    |           |   +---bin: binaries.sha256
+    |           |   |       
+    |           |   +---data
+    |           |   |   +---base
+    |           |   |   |   +---1
+    |           |   |   |   +---4
+    |           |   |   |   \---5
+    |           |   |   +---global
+    |           |   |   +---pg_logical
+    |           |   |   +---pg_multixact
+    |           |   |   |   +---members
+    |           |   |   |   \---offsets
+    |           |   |   +---pg_subtrans
+    |           |   |   +---pg_wal
+    |           |   |   \---pg_xact
+    |           |   +---doc
+    |           |   |   +---extension
+    |           |   |   \---postgresql
+    |           |   |       \---html
+    |           |   +---include
+    |           |   |   +---informix
+    |           |   |   |   \---esql
+    |           |   |   +---internal
+    |           |   |   |   \---libpq
+    |           |   |   +---libpq
+    |           |   |   +---libxml
+    |           |   |   +---libxslt
+    |           |   |   +---openssl
+    |           |   |   +---server
+    |           |   |   |   +---access
+    |           |   |   |   +---archive
+    |           |   |   |   +---backup
+    |           |   |   |   +---bootstrap
+    |           |   |   |   +---catalog
+    |           |   |   |   +---commands
+    |           |   |   |   +---common
+    |           |   |   |   +---datatype
+    |           |   |   |   +---executor
+    |           |   |   |   +---extension
+    |           |   |   |   |   +---cube
+    |           |   |   |   |   +---hstore
+    |           |   |   |   |   +---isn
+    |           |   |   |   |   +---ltree
+    |           |   |   |   |   \---seg
+    |           |   |   |   +---fe_utils
+    |           |   |   |   +---foreign
+    |           |   |   |   +---jit
+    |           |   |   |   +---lib
+    |           |   |   |   +---libpq
+    |           |   |   |   +---mb
+    |           |   |   |   +---nodes
+    |           |   |   |   +---optimizer
+    |           |   |   |   +---parser
+    |           |   |   |   +---partitioning
+    |           |   |   |   +---pch
+    |           |   |   |   +---port
+    |           |   |   |   |   +---atomics
+    |           |   |   |   |   +---win32
+    |           |   |   |   |   |   +---arpa
+    |           |   |   |   |   |   +---netinet
+    |           |   |   |   |   |   \---sys
+    |           |   |   |   |   \---win32_msvc
+    |           |   |   |   |       \---sys
+    |           |   |   |   +---portability
+    |           |   |   |   +---postmaster
+    |           |   |   |   +---regex
+    |           |   |   |   +---replication
+    |           |   |   |   +---rewrite
+    |           |   |   |   +---snowball
+    |           |   |   |   |   \---libstemmer
+    |           |   |   |   +---statistics
+    |           |   |   |   +---storage
+    |           |   |   |   +---tcop
+    |           |   |   |   +---tsearch
+    |           |   |   |   |   \---dicts
+    |           |   |   |   \---utils
+    |           |   |   \---unicode
+    |           |   +---lib
+    |           |   +---pg_data
+    |           |   |   +---base
+    |           |   |   |   +---1
+    |           |   |   |   +---4
+    |           |   |   |   \---5
+    |           |   |   +---global
+    |           |   |   +---pg_logical
+    |           |   |   +---pg_multixact
+    |           |   |   |   +---members
+    |           |   |   |   \---offsets
+    |           |   |   +---pg_stat
+    |           |   |   +---pg_subtrans
+    |           |   |   +---pg_wal
+    |           |   |   \---pg_xact
+    |           |   +---share
+    |           |   |   +---extension
+    |           |   |   +---locale
+    |           |   |   |   +---cs
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---de
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---el
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---es
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---fr
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---he
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---id
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---it
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---ja
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---ka
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---ko
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---nb
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---pl
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---pt_BR
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---ro
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---ru
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---sv
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---ta
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---tr
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---uk
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---vi
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   +---zh_CN
+    |           |   |   |   |   \---LC_MESSAGES
+    |           |   |   |   \---zh_TW
+    |           |   |   |       \---LC_MESSAGES
+    |           |   |   +---timezone
+    |           |   |   |   +---Africa
+    |           |   |   |   +---America
+    |           |   |   |   |   +---Argentina
+    |           |   |   |   |   +---Indiana
+    |           |   |   |   |   +---Kentucky
+    |           |   |   |   |   \---North_Dakota
+    |           |   |   |   +---Antarctica
+    |           |   |   |   +---Arctic
+    |           |   |   |   +---Asia
+    |           |   |   |   +---Atlantic
+    |           |   |   |   +---Australia
+    |           |   |   |   +---Brazil
+    |           |   |   |   +---Canada
+    |           |   |   |   +---Chile
+    |           |   |   |   +---Etc
+    |           |   |   |   +---Europe
+    |           |   |   |   +---Indian
+    |           |   |   |   +---Mexico
+    |           |   |   |   +---Pacific
+    |           |   |   |   \---US
+    |           |   |   +---timezonesets
+    |           |   |   \---tsearch_data
+    |           |   +---StackBuilder
+    |           |   |   \---share
+    |           |   |       \---i18n
+    |           |   |           +---de_DE
+    |           |   |           +---fr_FR
+    |           |   |           +---ja_JP
+    |           |   |           +---ru_RU
+    |           |   |           +---sv_SE
+    |           |   |           +---tr_TR
+    |           |   |           \---zh_CN
+    |           |   \---symbols
+    |           +---de: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---en: OS.Presentation.resources.dll
+    |           |       
+    |           +---es: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---fr: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---it: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---ja: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---ko: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---LatoFont
+    |           +---migration-profiles: patients_custom_template.json
+    |           |       
+    |           +---pl: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---pt-BR: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---ru: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---runtimes
+    |           |   +---linux-arm64
+    |           |   |   \---native
+    |           |   +---linux-musl-x64
+    |           |   |   \---native
+    |           |   +---linux-x64
+    |           |   |   \---native
+    |           |   +---osx
+    |           |   |   \---native: libSkiaSharp.dylib
+    |           |   |           
+    |           |   +---osx-arm64
+    |           |   |   \---native
+    |           |   +---osx-x64
+    |           |   |   \---native
+    |           |   +---unix
+    |           |   |   \---lib: \---net8.0, Microsoft.Data.SqlClient.dll
+    |           |   |               
+    |           |   +---win
+    |           |   |   \---lib: \---net8.0, Microsoft.Data.SqlClient.dll, System.Diagnostics.EventLog.dll, System.Management.dll, System.Security.Cryptography.Pkcs.dll
+    |           |   |               
+    |           |   +---win-arm64
+    |           |   |   \---native: libSkiaSharp.dll, Microsoft.Data.SqlClient.SNI.dll
+    |           |   |           
+    |           |   +---win-x64
+    |           |   |   \---native: libSkiaSharp.dll, Microsoft.Data.SqlClient.SNI.dll
+    |           |   |           
+    |           |   \---win-x86
+    |           |       \---native: libSkiaSharp.dll, Microsoft.Data.SqlClient.SNI.dll
+    |           |               
+    |           +---tr: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           +---zh-Hans: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |           |       
+    |           \---zh-Hant: Microsoft.Data.SqlClient.resources.dll, Microsoft.TestPlatform.CommunicationUtilities.resources.dll, Microsoft.TestPlatform.CoreUtilities.resources.dll, Microsoft.TestPlatform.CrossPlatEngine.resources.dll, Microsoft.VisualStudio.TestPlatform.Common.resources.dll, Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+    |                   
+    +---Domain
+    +---Infrastructure: BackupEngineServiceTests.cs, HealthMonitorServiceTests.cs, PostgresProcessManagerTests.cs
+    |   |   
+    |   \---Security: Phase1IntegrationTests.cs
+    |           
+    +---obj: OS.Tests.csproj.nuget.dgspec.json, OS.Tests.csproj.nuget.g.props, OS.Tests.csproj.nuget.g.targets, project.assets.json, project.nuget.cache
+    |   |   
+    |   +---Debug
+    |   |   \---net8.0-windows: .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Tests.AssemblyInfo.cs, OS.Tests.AssemblyInfoInputs.cache, OS.Tests.assets.cache, OS.Tests.csproj.AssemblyReference.cache, OS.Tests.csproj.FileListAbsolute.txt, OS.Tests.GeneratedMSBuildEditorConfig.editorconfig, OS.Tests.GlobalUsings.g.cs
+    |   |       |   
+    |   |       +---Avalonia: Resources.Inputs.cache
+    |   |       |       
+    |   |       +---ref
+    |   |       \---refint
+    |   \---Release
+    |       \---net8.0-windows: .NETCoreApp,Version=v8.0.AssemblyAttributes.cs, OS.Tests.AssemblyInfo.cs, OS.Tests.AssemblyInfoInputs.cache, OS.Tests.assets.cache, OS.Tests.csproj.AssemblyReference.cache, OS.Tests.csproj.CoreCompileInputs.cache, OS.Tests.csproj.FileListAbsolute.txt, OS.Tests.csproj.Up2Date, OS.Tests.dll, OS.Tests.GeneratedMSBuildEditorConfig.editorconfig, OS.Tests.genruntimeconfig.cache, OS.Tests.GlobalUsings.g.cs, OS.Tests.pdb
+    |           |   
+    |           +---Avalonia: Resources.Inputs.cache
+    |           |       
+    |           +---ref: OS.Tests.dll
+    |           |       
+    |           \---refint: OS.Tests.dll
+    |                   
+    \---TestResults: gold_master_closure_2026-06-05.trx, test_results.trx, test_results_2026-06-04.trx

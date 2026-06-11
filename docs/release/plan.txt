@@ -1,0 +1,409 @@
+MISIÓN – GOLD MASTER CLOSURE AUDIT AND IMPLEMENTATION
+
+OBJETIVO
+
+NO asumir que el reporte anterior es correcto.
+
+Realizar una auditoría técnica completa de todo el repositorio, verificando nuevamente cada módulo, servicio, entidad, interfaz, flujo, integración, política de seguridad, mecanismo de cumplimiento, edición de distribución y componente clínico.
+
+La misión NO consiste únicamente en implementar los hallazgos reportados previamente.
+
+La misión consiste en:
+
+1. Verificar si los hallazgos reportados realmente existen.
+2. Detectar funcionalidades ya implementadas pero no conectadas.
+3. Detectar funcionalidades implementadas parcialmente.
+4. Detectar funcionalidades ocultas o no referenciadas.
+5. Detectar servicios huérfanos.
+6. Detectar entidades huérfanas.
+7. Detectar vistas huérfanas.
+8. Detectar módulos clínicos incompletos.
+9. Detectar problemas de navegación.
+10. Detectar problemas de RBAC.
+11. Detectar problemas de distribución.
+12. Detectar problemas de cumplimiento normativo.
+13. Corregir automáticamente todo lo posible.
+
+──────────────────────────────
+
+FASE 1 – REAUDITORÍA COMPLETA
+
+Recorrer la totalidad del repositorio.
+
+Analizar:
+
+* src/
+* tools/
+* installer/
+* build/
+* scripts/
+* migrations/
+* infrastructure/
+* domain/
+* application/
+* presentation/
+
+No basarse únicamente en búsquedas por nombre.
+
+Construir un mapa real de:
+
+* Entidades
+* Servicios
+* Interfaces
+* Casos de uso
+* Repositorios
+* ViewModels
+* Pages
+* Windows
+* Navigation targets
+* Menús
+* Permisos
+* Licencias
+* Build configurations
+
+Generar un inventario completo.
+
+──────────────────────────────
+
+FASE 2 – VALIDACIÓN DE DISTRIBUCIÓN
+
+Verificar nuevamente:
+
+Developer Edition
+Admin Edition
+User LAN Edition
+User Standalone Edition
+Demo Edition
+
+Confirmar:
+
+* Capacidades
+* Restricciones
+* Licenciamiento
+* HWID
+* RBAC
+* Menús
+* Navegación
+* Servicios disponibles
+* Servicios bloqueados
+
+Corregir cualquier fuga funcional.
+
+Si un módulo no corresponde a una edición:
+
+* Debe desaparecer visualmente.
+* Debe desaparecer de navegación.
+* Debe bloquearse en backend.
+* Debe bloquearse mediante RBAC.
+
+No aceptar únicamente bloqueo backend.
+
+──────────────────────────────
+
+FASE 3 – DETECCIÓN DE CÓDIGO HUÉRFANO
+
+Localizar:
+
+* Servicios nunca llamados.
+* Interfaces nunca utilizadas.
+* Entidades nunca referenciadas.
+* ViewModels nunca instanciados.
+* Pages nunca navegables.
+* Menús sin destino.
+* Destinos sin menú.
+* Casos de uso sin UI.
+* UI sin backend.
+
+Clasificar cada hallazgo.
+
+Determinar si debe:
+
+* Conectarse.
+* Repararse.
+* Eliminarse.
+
+──────────────────────────────
+
+FASE 4 – MÓDULOS CLÍNICOS
+
+Verificar completamente:
+
+Recepción
+Caja
+Farmacia
+Laboratorio
+Imagenología
+Especialidades
+Expediente Clínico
+Agenda
+Cirugía
+Interoperabilidad
+
+Para cada módulo validar:
+
+1. Entidades.
+2. Persistencia.
+3. Servicios.
+4. Casos de uso.
+5. Auditoría.
+6. RBAC.
+7. UI.
+8. Navegación.
+9. Reportes.
+10. Integración con otros módulos.
+
+Si existe backend sin UI:
+
+Construir la UI.
+
+Si existe UI sin backend:
+
+Conectar backend.
+
+Si existe backend y UI sin navegación:
+
+Conectar navegación.
+
+──────────────────────────────
+
+FASE 5 – FLUJO CLÍNICO COMPLETO
+
+Validar y ejecutar:
+
+Recepción
+→ Consulta
+→ Laboratorio
+→ Imagenología
+→ Diagnóstico
+→ Farmacia
+→ Caja
+→ Auditoría
+
+Verificar:
+
+* Persistencia.
+* Integridad.
+* Auditoría.
+* Navegación.
+* Permisos.
+* Reportes.
+* Historial clínico.
+
+Implementar cualquier conexión faltante.
+
+──────────────────────────────
+
+FASE 6 – ONBOARDING INSTITUCIONAL
+
+Verificar:
+
+* Primer arranque.
+* Activación.
+* Registro administrador.
+* Personal autorizado.
+* Login.
+* Roles.
+* Permisos.
+
+Implementar obligatoriedad.
+
+Ningún usuario debe operar el sistema si:
+
+* No existe administrador.
+* No existe personal autorizado.
+* No existe activación válida.
+
+Eliminar cualquier bypass.
+
+──────────────────────────────
+
+FASE 7 – PERSONAL AUTORIZADO
+
+Verificar:
+
+* Altas.
+* Bajas.
+* Ediciones.
+* Búsquedas.
+* Suspensiones.
+* Reactivaciones.
+
+Conectar obligatoriamente:
+
+AuthorizedPersonnel
+→ Registro de usuarios
+→ Login
+→ Operación
+
+Un usuario no autorizado no debe poder:
+
+* Registrarse.
+* Iniciar sesión.
+* Operar.
+
+──────────────────────────────
+
+FASE 8 – RENOVACIONES
+
+Verificar:
+
+Mensual
+Semestral
+Anual
+Vitalicia
+
+Implementar acumulación automática.
+
+Ejemplo:
+
+Vence:
+31 enero
+
+Pago:
+28 enero
+
+Nueva vigencia:
+
+31 enero + período
+
+NO
+
+28 enero + período
+
+Implementar lógica centralizada.
+
+Eliminar cálculos manuales.
+
+──────────────────────────────
+
+FASE 9 – CUMPLIMIENTO NORMATIVO
+
+Evaluar cumplimiento funcional de:
+
+* LFPDPPP.
+* Derechos ARCO.
+* Expediente clínico.
+* Trazabilidad.
+* Auditoría.
+* Integridad documental.
+* Interoperabilidad.
+
+No buscar únicamente referencias textuales.
+
+Verificar capacidades implementadas.
+
+Si existe cumplimiento funcional:
+
+Documentarlo.
+
+Si falta cumplimiento:
+
+Implementarlo.
+
+──────────────────────────────
+
+FASE 10 – INTEROPERABILIDAD
+
+Verificar:
+
+HL7
+FHIR
+DICOM
+REST
+
+Validar:
+
+* Backend.
+* Persistencia.
+* Configuración.
+* Administración.
+* UI.
+
+Si falta interfaz administrativa:
+
+Construirla.
+
+──────────────────────────────
+
+FASE 11 – MIGRACIÓN
+
+Verificar:
+
+Excel
+CSV
+SQLite
+SQL Server
+MySQL
+PostgreSQL
+
+Implementar:
+
+* Validación.
+* Auditoría.
+* Integridad.
+* Trazabilidad.
+* Cifrado.
+* Compresión.
+
+Completar cualquier fuente faltante.
+
+──────────────────────────────
+
+FASE 12 – GOLD MASTER HARDENING
+
+Corregir:
+
+* Warnings.
+* Errores.
+* Nullability.
+* Navegación rota.
+* Dependencias rotas.
+* Inyecciones faltantes.
+* Configuración inconsistente.
+* Menús inconsistentes.
+* Permisos inconsistentes.
+
+──────────────────────────────
+
+FASE 13 – IMPLEMENTACIÓN
+
+No limitarse a reportar.
+
+Implementar directamente:
+
+* Conexiones faltantes.
+* Servicios faltantes.
+* ViewModels faltantes.
+* Navegación faltante.
+* UI faltante.
+* Integraciones faltantes.
+* Validaciones faltantes.
+* Enforcement faltante.
+
+──────────────────────────────
+
+FASE 14 – REPORTE FINAL
+
+Entregar:
+
+1. Inventario completo.
+2. Hallazgos reales.
+3. Hallazgos corregidos.
+4. Hallazgos pendientes.
+5. Código modificado.
+6. Archivos modificados.
+7. Riesgos residuales.
+8. Porcentaje real de avance.
+
+No considerar un módulo ausente si existen entidades, persistencia y servicios.
+
+Clasificar cada módulo como:
+
+* Completo.
+* Funcional sin UI.
+* Funcional parcial.
+* Conectado parcialmente.
+* Pendiente.
+* Ausente.
+
+Emitir porcentaje final basado en capacidad operativa real y no únicamente en presencia de interfaz gráfica.

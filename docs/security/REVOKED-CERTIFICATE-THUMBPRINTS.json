@@ -1,0 +1,14 @@
+{
+  "description": "Thumbprints SHA1 (sin dos puntos) de certificados REVOCADOS. No reutilizar ni confiar.",
+  "revokedAfterRotation": "2026-05-29",
+  "doNotUseFileNames": [
+    "cert/ClinicOS_CodeSigning.pfx",
+    "cert/ClinicOS_cer.pfx",
+    "SoftwareOS_Compliance.pfx",
+    "SoftwareOS_Compliance.cer",
+    "ClinicOS_CodeSigning.pfx",
+    "ClinicOS_cer.pfx"
+  ],
+  "revokedThumbprints": [],
+  "notes": "Ejecutar scripts/security/rotation/Get-CompromisedThumbprints.ps1 para poblar revokedThumbprints antes de distribuir."
+}

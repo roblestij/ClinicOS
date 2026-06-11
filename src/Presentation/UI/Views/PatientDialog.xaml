@@ -1,0 +1,41 @@
+<Window x:Class="OS.Presentation.UI.Views.PatientDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+        Title="PatientDialog_New"
+        Height="550" Width="450"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock x:Name="TitleText" Tag="PatientDialog_New" FontSize="20" FontWeight="Bold" Margin="0,0,0,20"/>
+        <ScrollViewer Grid.Row="1">
+            <StackPanel>
+                <TextBlock x:Name="FirstNameLabel" Tag="Patient_FirstName" Margin="0,0,0,5"/>
+                <ui:TextBox x:Name="FirstNameTextBox" Margin="0,0,0,10"/>
+                <TextBlock x:Name="LastNameLabel" Tag="Patient_LastName" Margin="0,0,0,5"/>
+                <ui:TextBox x:Name="LastNameTextBox" Margin="0,0,0,10"/>
+                <TextBlock x:Name="DOBLabel" Tag="Patient_Dob" Margin="0,0,0,5"/>
+                <DatePicker x:Name="DOBPicker" Margin="0,0,0,10"/>
+                <TextBlock x:Name="MRNLabel" Tag="Patient_Mrn" Margin="0,0,0,5"/>
+                <ui:TextBox x:Name="MRNTextBox" Margin="0,0,0,10"/>
+                <TextBlock x:Name="PhoneLabel" Tag="Patient_Phone" Margin="0,0,0,5"/>
+                <ui:TextBox x:Name="PhoneTextBox" Margin="0,0,0,10"/>
+                <TextBlock x:Name="EmailLabel" Tag="Patient_Email" Margin="0,0,0,5"/>
+                <ui:TextBox x:Name="EmailTextBox" Margin="0,0,0,10"/>
+                <TextBlock x:Name="AddressLabel" Tag="Patient_Address" Margin="0,0,0,5"/>
+                <ui:TextBox x:Name="AddressTextBox" Margin="0,0,0,10"/>
+                <TextBlock x:Name="NotesLabel" Tag="Patient_Notes" Margin="0,0,0,5"/>
+                <ui:TextBox x:Name="NotesTextBox" AcceptsReturn="True" Height="60" TextWrapping="Wrap"/>
+            </StackPanel>
+        </ScrollViewer>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+            <ui:Button x:Name="CancelButton" Tag="Common_Cancel" Margin="0,0,10,0" Click="CancelButton_Click"/>
+            <ui:Button x:Name="SaveButton" Tag="Common_Save" Appearance="Primary" Click="SaveButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

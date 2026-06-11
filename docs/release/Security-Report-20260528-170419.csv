@@ -1,0 +1,4 @@
+"Category","Check","Status","Details"
+"Permisos","Verificaci??n de permisos de archivos .exe","PASS","Permisos de archivos correctos"
+"Integridad","Verificaci??n de hash SHA256 del ejecutable","PASS","Hash: 61D40948190281DC4C0A5580CF50B91D822B074E1EF59ABF13AC2F6E28174AA9"
+"Licencia","Verificaci??n de archivos de licencia","WARN","No se encontraron archivos de licencia en certificates/"

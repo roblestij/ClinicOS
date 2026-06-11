@@ -1,0 +1,46 @@
+<Page x:Class="OS.Presentation.UI.Views.MedicalRecordsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      Title="Expediente clínico">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock x:Name="HeaderText" Text="Expediente clínico" FontSize="28" FontWeight="Bold" VerticalAlignment="Center"/>
+            <ui:Button Grid.Column="1" x:Name="RefreshButton" Content="Actualizar" Icon="ArrowClockwise24" Click="RefreshButton_Click"/>
+        </Grid>
+
+        <TextBlock Grid.Row="1"
+                   x:Name="SummaryText"
+                   Margin="0,0,0,10"
+                   Opacity="0.75"
+                   TextWrapping="Wrap"/>
+
+        <ui:Card Grid.Row="2">
+            <DataGrid x:Name="MedicalRecordsDataGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      GridLinesVisibility="Horizontal"
+                      HeadersVisibility="Column">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Fecha" Binding="{Binding Date, StringFormat=g}" Width="150"/>
+                    <DataGridTextColumn Header="Paciente" Binding="{Binding PatientName}" Width="220"/>
+                    <DataGridTextColumn Header="Doctor" Binding="{Binding DoctorName}" Width="180"/>
+                    <DataGridTextColumn Header="Código" Binding="{Binding DiagnosisCode}" Width="110"/>
+                    <DataGridTextColumn Header="Diagnóstico" Binding="{Binding Diagnosis}" Width="*"/>
+                    <DataGridCheckBoxColumn Header="Cerrado" Binding="{Binding IsLocked}" Width="80"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </ui:Card>
+    </Grid>
+</Page>

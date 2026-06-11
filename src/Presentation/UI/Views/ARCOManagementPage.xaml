@@ -1,0 +1,109 @@
+<Page x:Class="OS.Presentation.UI.Views.ARCOManagementPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      Title="ARCOManagement"
+      Loaded="Page_Loaded">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Tag="Page_ARCOManagement_Title"
+                FontSize="24"
+                FontWeight="Bold"
+                Margin="0,0,0,10"/>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0"
+                    Orientation="Vertical"
+                    Margin="0,0,15,0">
+                <TextBlock Text="ARCO request manager"
+                        FontWeight="SemiBold"
+                        Margin="0,0,0,10"/>
+                <ui:TextBox x:Name="ArcoPatientIdTextBox"
+                        PlaceholderText="Patient ID"
+                        Margin="0,0,0,10"/>
+                <ComboBox x:Name="RequestTypeCombo"
+                        Width="180">
+                    <ComboBoxItem>Access</ComboBoxItem>
+                    <ComboBoxItem>Rectification</ComboBoxItem>
+                    <ComboBoxItem>Cancellation</ComboBoxItem>
+                    <ComboBoxItem>Opposition</ComboBoxItem>
+                </ComboBox>
+                <ui:TextBox x:Name="RequestDescriptionTextBox"
+                        PlaceholderText="Request description"
+                        Height="80"
+                        AcceptsReturn="True"
+                        TextWrapping="Wrap"/>
+                <ui:Button x:Name="OpenArcoRequestButton"
+                        Content="Open ARCO request"
+                        Tag="Common_Create"
+                        Click="OpenArcoRequestButton_Click"/>
+                <ui:TextBox x:Name="ArcoRequestIdTextBox"
+                        PlaceholderText="Request ID"/>
+                <ui:TextBox x:Name="ArcoResolutionTextBox"
+                        PlaceholderText="Resolution notes"
+                        Height="80"
+                        AcceptsReturn="True"
+                        TextWrapping="Wrap"/>
+                <ui:Button x:Name="ResolveArcoRequestButton"
+                        Content="Resolve request"
+                        Tag="Common_Resolve"
+                        Click="ResolveArcoRequestButton_Click"/>
+                <ui:Button x:Name="ExportPatientDataButton"
+                        Content="Export patient data"
+                        Tag="Button_ExportPatientData"
+                        Click="ExportPatientDataButton_Click"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1"
+                    Orientation="Vertical"
+                    Margin="0,0,0,0">
+                <TextBlock Text="Privacy rights actions"
+                        FontWeight="SemiBold"
+                        Margin="0,0,0,10"/>
+                <ui:TextBox x:Name="RectifyPatientIdTextBox"
+                        PlaceholderText="Patient ID"/>
+                <ui:TextBox x:Name="RectifyFieldNameTextBox"
+                        PlaceholderText="Field to rectify"/>
+                <ui:TextBox x:Name="RectifyNewValueTextBox"
+                        PlaceholderText="New value"/>
+                <ui:Button x:Name="RectifyDataButton"
+                        Content="Rectify patient data"
+                        Tag="Button_RectifyData"
+                        Click="RectifyDataButton_Click"/>
+                <ui:TextBox x:Name="AnonymizePatientIdTextBox"
+                        PlaceholderText="Patient ID"/>
+                <ui:TextBox x:Name="AnonymizeReasonTextBox"
+                        PlaceholderText="Anonymization reason"
+                        Height="60"
+                        AcceptsReturn="True"
+                        TextWrapping="Wrap"/>
+                <ui:Button x:Name="AnonymizeDataButton"
+                        Content="Anonymize patient data"
+                        Tag="Button_AnonymizeData"
+                        Click="AnonymizeDataButton_Click"/>
+                <ui:TextBox x:Name="OppositionPatientIdTextBox"
+                        PlaceholderText="Patient ID"/>
+                <ui:TextBox x:Name="OppositionPurposeTextBox"
+                        PlaceholderText="Purpose of opposition"/>
+                <ui:TextBox x:Name="OppositionReasonTextBox"
+                        PlaceholderText="Opposition reason"
+                        Height="60"
+                        AcceptsReturn="True"
+                        TextWrapping="Wrap"/>
+                <ui:Button x:Name="RecordOppositionButton"
+                        Content="Record opposition"
+                        Tag="Button_RecordOpposition"
+                        Click="RecordOppositionButton_Click"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Page>

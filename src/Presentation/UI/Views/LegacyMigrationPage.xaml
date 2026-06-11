@@ -1,0 +1,62 @@
+<Page x:Class="OS.Presentation.UI.Views.LegacyMigrationPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      Title="Page_Migration_Title">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Tag="Page_Migration_Title" FontSize="28" FontWeight="Bold" Margin="0,0,0,20"/>
+
+        <ui:Card Grid.Row="1" Margin="0,0,0,20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1*"/>
+                    <ColumnDefinition Width="2*"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Tag="Page_Migration_SourceType" Opacity="0.7"/>
+                <ComboBox x:Name="SourceTypeComboBox" Grid.Row="0" Grid.Column="1" SelectionChanged="SourceTypeComboBox_SelectionChanged"/>
+
+                <TextBlock Grid.Row="1" Grid.Column="0" Tag="Page_Migration_Entity" Opacity="0.7"/>
+                <ComboBox x:Name="EntityTypeComboBox" Grid.Row="1" Grid.Column="1" SelectionChanged="EntityTypeComboBox_SelectionChanged"/>
+
+                <TextBlock Grid.Row="2" Grid.Column="0" Tag="Page_Migration_Profile" Opacity="0.7" x:Name="ProfileLabel" Visibility="Collapsed"/>
+                <ComboBox x:Name="ProfileComboBox" Grid.Row="2" Grid.Column="1" DisplayMemberPath="DisplayName" SelectedValuePath="Id" Visibility="Collapsed"/>
+
+                <TextBlock Grid.Row="3" Grid.Column="0" Tag="Page_Migration_FilePath" Opacity="0.7" x:Name="FilePathLabel"/>
+                <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Horizontal">
+                    <TextBox x:Name="SourcePathTextBox" Width="400"/>
+                    <ui:Button x:Name="BrowseButton" Tag="Common_Browse" Click="BrowseButton_Click" Margin="10,0,0,0"/>
+                </StackPanel>
+
+                <TextBlock Grid.Row="4" Grid.Column="0" Tag="Page_Migration_Connection" Opacity="0.7" x:Name="ConnectionStringLabel" Visibility="Collapsed"/>
+                <TextBox x:Name="ConnectionStringTextBox" Grid.Row="4" Grid.Column="1" Visibility="Collapsed" Height="100" AcceptsReturn="True" TextWrapping="Wrap"/>
+
+                <StackPanel Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,10,0,0">
+                    <ui:Button x:Name="ValidateButton" Tag="Common_Validate" Click="ValidateButton_Click" Margin="0,0,10,0"/>
+                    <ui:Button x:Name="ImportButton" Tag="Common_Import" Click="ImportButton_Click"/>
+                </StackPanel>
+            </Grid>
+        </ui:Card>
+
+        <ui:Card Grid.Row="2" Margin="0,0,0,20">
+            <StackPanel>
+                <TextBlock Tag="Page_Migration_Status" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                <TextBlock x:Name="SummaryTextBlock" Tag="Page_Migration_Ready" TextWrapping="Wrap"/>
+            </StackPanel>
+        </ui:Card>
+
+        <ui:Card Grid.Row="3">
+            <StackPanel>
+                <TextBlock Tag="Page_Migration_Details" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                <TextBox x:Name="ResultTextBox" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Height="240" IsReadOnly="True"/>
+            </StackPanel>
+        </ui:Card>
+    </Grid>
+</Page>

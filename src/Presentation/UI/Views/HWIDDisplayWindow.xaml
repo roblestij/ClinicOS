@@ -1,0 +1,44 @@
+<Window x:Class="OS.Presentation.UI.Views.HWIDDisplayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Hwid_WindowTitle"
+        Height="450" Width="600"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#F5F5F5">
+    <Border BorderBrush="#2E7D32" BorderThickness="3" Background="White" Margin="20">
+        <Grid Margin="30">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <StackPanel Grid.Row="0" Margin="0,0,0,25">
+                <TextBlock Tag="Hwid_Title" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" Foreground="#2E7D32"/>
+                <TextBlock Tag="Hwid_Subtitle" FontSize="14" TextAlignment="Center" Foreground="#666" Margin="0,10,0,0"/>
+            </StackPanel>
+            <Border Grid.Row="1" Background="#E8F5E9" BorderBrush="#A5D6A7" BorderThickness="2" Padding="25" CornerRadius="8">
+                <StackPanel>
+                    <TextBlock Tag="Hwid_Label" FontWeight="SemiBold" FontSize="16" Foreground="#2E7D32" Margin="0,0,0,15"/>
+                    <Border Background="White" BorderBrush="#2E7D32" BorderThickness="2" Padding="15" CornerRadius="4">
+                        <TextBlock x:Name="HWIDTextBlock" Tag="Hwid_Loading" FontSize="18" FontWeight="Bold" FontFamily="Consolas" TextAlignment="Center" Foreground="#1B5E20"/>
+                    </Border>
+                    <TextBlock Tag="Hwid_CopyHint" FontSize="13" TextAlignment="Center" Foreground="#E65100" FontWeight="SemiBold" Margin="0,15,0,0"/>
+                </StackPanel>
+            </Border>
+            <StackPanel Grid.Row="2" Margin="0,25,0,0">
+                <TextBlock Tag="Hwid_Instructions" FontWeight="SemiBold" FontSize="14" Foreground="#333" Margin="0,0,0,10"/>
+                <StackPanel Margin="20,0,0,0">
+                    <TextBlock Tag="Hwid_Step1" FontSize="13" Margin="0,0,0,5"/>
+                    <TextBlock Tag="Hwid_Step2" FontSize="13" Margin="0,0,0,5"/>
+                    <TextBlock Tag="Hwid_Step3" FontSize="13" Margin="0,0,0,5"/>
+                    <TextBlock Tag="Hwid_Step4" FontSize="13" Margin="0,0,0,5"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,25,0,0">
+                    <Button x:Name="CopyButton" Tag="Hwid_CopyButton" Click="OnCopyClick" Background="#2E7D32" Foreground="White" BorderThickness="0" Margin="0,0,15,0"/>
+                    <Button x:Name="ContinueButton" Tag="Hwid_ContinueButton" Click="OnContinueClick" Background="#1976D2" Foreground="White" BorderThickness="0"/>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

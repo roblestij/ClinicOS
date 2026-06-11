@@ -1,0 +1,725 @@
+# CLINICOS — DOCUMENTO MAESTRO DE TRANSFORMACIÓN
+
+## Roadmap Arquitectónico, Operacional y Regulatorio
+
+### Versión 1.0
+
+### Fecha: Mayo 2026
+
+---
+
+# 1. VISIÓN DEL PRODUCTO
+
+## Objetivo Estratégico
+
+ClinicOS será una plataforma clínica offline-first de grado enterprise enfocada en:
+
+* confiabilidad operacional,
+* cumplimiento regulatorio,
+* trazabilidad clínica,
+* operación autónoma sin nube,
+* modularidad funcional,
+* seguridad local,
+* auditoría legalmente defendible.
+
+El sistema NO será construido como un conjunto de módulos médicos independientes por especialidad.
+
+El sistema evolucionará hacia:
+
+# “Clinical Platform Engine”
+
+donde:
+
+* existe un único motor clínico,
+* configurable mediante perfiles de especialidad,
+* extensible mediante capacidades,
+* desacoplado de la UI,
+* con cumplimiento integrado desde el core.
+
+---
+
+# 2. PRINCIPIOS ARQUITECTÓNICOS
+
+## 2.1 Principios obligatorios
+
+### Offline-first real
+
+Toda operación crítica debe funcionar sin internet.
+
+---
+
+### Security-first
+
+Toda escritura, acceso y sincronización debe ser validada.
+
+---
+
+### Compliance-native
+
+El cumplimiento no es un addon.
+Forma parte del dominio.
+
+---
+
+### Configuración sobre duplicación
+
+No crear módulos separados para cada especialidad.
+
+---
+
+### Vertical slices completas
+
+Cada funcionalidad debe recorrer:
+UI → Application → Domain → Infrastructure → Persistencia.
+
+---
+
+### No hardcoded workflows
+
+Toda lógica configurable debe migrar a metadata.
+
+---
+
+### Immutable auditability
+
+Toda acción crítica debe dejar evidencia auditable.
+
+---
+
+# 3. VISIÓN FUNCIONAL
+
+# 3.1 Módulos reales del sistema
+
+## Clinical Core
+
+Consultas, expediente, notas, diagnósticos, recetas.
+
+---
+
+## Imaging
+
+Estudios, imágenes, interpretación.
+
+---
+
+## Laboratory
+
+Órdenes y resultados.
+
+---
+
+## Pharmacy
+
+Inventario y dispensación.
+
+---
+
+## Billing
+
+Caja, pagos, facturación.
+
+---
+
+## Administration
+
+Licencias, RBAC, auditoría, compliance.
+
+---
+
+# 3.2 Lo que NO son módulos
+
+Las siguientes especialidades NO deben implementarse como módulos independientes:
+
+* Pediatría
+* Psiquiatría
+* Medicina General
+* Medicina Interna
+* Ginecología
+* Nutrición
+* Dermatología
+
+Todas serán:
+
+* perfiles,
+* plantillas,
+* extensiones,
+* configuraciones.
+
+---
+
+# 4. ESTADO ACTUAL
+
+## Situación detectada
+
+### Fortalezas
+
+* Clean Architecture real
+* Offline-first auténtico
+* Licenciamiento robusto
+* Auditoría avanzada
+* Seguridad aceptable
+* Dominio clínico amplio
+* Modelo de compliance sólido
+
+---
+
+### Debilidades
+
+* Poca integración vertical
+* Demasiadas entidades sin flujo completo
+* UI parcialmente desacoplada
+* Seguridad comercial vulnerable
+* Operación PostgreSQL compleja
+* Módulos huérfanos
+* Mucho código no conectado
+
+---
+
+# 5. OBJETIVO FINAL DE ARQUITECTURA
+
+# Arquitectura destino
+
+## Núcleo clínico único
+
+### Entidades Core
+
+* ClinicalEncounter
+* EncounterNote
+* Diagnosis
+* Prescription
+* VitalSigns
+* ClinicalAttachment
+* ClinicalSignature
+
+---
+
+## Sistema de configuración
+
+* SpecialtyProfile
+* EncounterTemplate
+* FieldDefinition
+* WorkflowDefinition
+* UISectionDefinition
+
+---
+
+## Sistema de extensiones
+
+* PsychiatryExtension
+* PediatricsExtension
+* EmergencyExtension
+
+Las extensiones:
+
+* NO modifican el núcleo,
+* NO duplican workflows,
+* solo agregan metadata.
+
+---
+
+# 6. ROADMAP MAESTRO
+
+# FASE 0 — HARDENING CRÍTICO
+
+## Objetivo
+
+Eliminar vulnerabilidades que comprometen:
+
+* seguridad,
+* licenciamiento,
+* comercialización.
+
+---
+
+## Tareas
+
+### Remover PFX del repositorio
+
+CRÍTICO.
+
+---
+
+### Revocar certificados comprometidos
+
+---
+
+### Separar:
+
+* code signing,
+* TLS,
+* license signing.
+
+---
+
+### Eliminar passwords hardcodeados
+
+---
+
+### Hacer obligatorio el PIN de licencia
+
+---
+
+### Cablear LicenseValidationInterceptor
+
+Toda escritura debe pasar por enforcement centralizado.
+
+---
+
+### Eliminar bypass FREE_VERSION/DEMO_VERSION
+
+---
+
+## Definition of Done
+
+* No secretos en repositorio
+* Interceptor activo
+* Licencias imposibles de emitir externamente
+* PIN obligatorio
+* Build productiva endurecida
+
+---
+
+Estado: CERRADA — Fecha: 2026-05-30
+Confirmación: Fase 0 completada según directiva del equipo; continuar con Fase 1 (Estabilización).
+
+
+# FASE 1 — ESTABILIZACIÓN OPERACIONAL
+
+## Objetivo
+
+Garantizar:
+
+* instalación,
+* arranque,
+* recuperación,
+* operación consistente.
+
+---
+
+## Decisión estratégica requerida
+
+Elegir motor principal:
+
+### Opción recomendada SMB:
+
+SQLite + SQLCipher
+
+### Opción enterprise:
+
+PostgreSQL Service
+
+---
+
+## Tareas
+
+### Implementar HealthCheck centralizado
+
+---
+
+### Reescribir startup pipeline
+
+---
+
+### Manejo transaccional de migraciones
+
+---
+
+### Recovery mode
+
+---
+
+### Sistema de backups automáticos
+
+---
+
+### Restore verificado
+
+---
+
+## Definition of Done
+
+* instalación reproducible,
+* recovery funcional,
+* backup automático,
+* startup deterministic,
+* migraciones seguras.
+
+---
+
+# FASE 2 — REFACCIÓN DEL CLINICAL ENGINE
+
+## Objetivo
+
+Transformar el dominio clínico disperso en:
+
+* un único motor clínico extensible.
+
+---
+
+## Tareas
+
+### Crear ClinicalEncounter como agregado principal
+
+---
+
+### Unificar:
+
+* consultas,
+* notas,
+* diagnósticos,
+* recetas.
+
+---
+
+### Eliminar duplicación entre especialidades
+
+---
+
+### Crear SpecialtyProfile
+
+---
+
+### Crear EncounterTemplate
+
+---
+
+### Crear sistema metadata-driven
+
+---
+
+## Resultado esperado
+
+La UI clínica debe configurarse por:
+
+* templates,
+* metadata,
+* specialty profiles.
+
+NO por código hardcodeado.
+
+---
+
+## Definition of Done
+
+* un solo flujo clínico,
+* múltiples especialidades configurables,
+* cero duplicación clínica.
+
+---
+
+# FASE 3 — VERTICAL SLICES COMPLETAS
+
+## Objetivo
+
+Completar workflows reales de producción.
+
+---
+
+# Slice 1 — Paciente
+
+Debe incluir:
+
+* registro,
+* edición,
+* historial,
+* consentimiento,
+* auditoría.
+
+---
+
+# Slice 2 — Consulta
+
+Debe incluir:
+
+* SOAP,
+* diagnósticos,
+* receta,
+* firma,
+* impresión.
+
+---
+
+# Slice 3 — Caja
+
+Debe incluir:
+
+* cobro,
+* recibos,
+* arqueos.
+
+---
+
+# Slice 4 — Farmacia
+
+Debe incluir:
+
+* stock,
+* dispensación,
+* alertas.
+
+---
+
+# Slice 5 — Administración
+
+Debe incluir:
+
+* RBAC,
+* auditoría,
+* licencias,
+* compliance.
+
+---
+
+## Definition of Done
+
+Cada slice:
+
+* usable,
+* integrada,
+* auditada,
+* persistente,
+* validada.
+
+---
+
+# FASE 4 — REFACTORIZACIÓN UI
+
+## Objetivo
+
+Eliminar:
+
+* code-behind excesivo,
+* navegación rígida,
+* pantallas huérfanas.
+
+---
+
+## Tareas
+
+### Migrar a MVVM real
+
+---
+
+### Implementar NavigationService central
+
+---
+
+### Shell modular
+
+---
+
+### Feature flags
+
+---
+
+### UI metadata-driven
+
+---
+
+## Definition of Done
+
+* navegación desacoplada,
+* ViewModels reales,
+* UI dinámica,
+* pantallas reutilizables.
+
+---
+
+# FASE 5 — COMPLIANCE CERTIFICABLE
+
+## Objetivo
+
+Convertir compliance en evidencia verificable.
+
+---
+
+## México
+
+### NOM-004-SSA3
+
+---
+
+### NOM-024-SSA3
+
+---
+
+### Protección de Datos Personales
+
+---
+
+## USA
+
+### HIPAA
+
+---
+
+### HITECH
+
+---
+
+# MATRIZ OBLIGATORIA
+
+| Requisito | Implementación | Evidencia | Test |
+| --------- | -------------- | --------- | ---- |
+
+---
+
+## Definition of Done
+
+* trazabilidad documental,
+* cobertura normativa,
+* evidencia verificable.
+
+---
+
+# FASE 6 — PREPARACIÓN PRODUCCIÓN
+
+## Objetivo
+
+Operación enterprise real.
+
+---
+
+## Tareas
+
+### Instalador firmado
+
+---
+
+### Actualizaciones seguras
+
+---
+
+### Telemetría opcional
+
+---
+
+### Logs estructurados
+
+---
+
+### Crash reporting
+
+---
+
+### Diagnóstico remoto opcional
+
+---
+
+## Definition of Done
+
+* instalación profesional,
+* soporte operativo,
+* observabilidad.
+
+---
+
+# FASE 7 — EXPANSIÓN ENTERPRISE
+
+## Objetivo
+
+Escalamiento futuro.
+
+---
+
+## Tareas
+
+### Multi-site sync
+
+---
+
+### Replicación offline
+
+---
+
+### HL7/FHIR
+
+---
+
+### PACS/DICOM
+
+---
+
+### Multi-tenant opcional
+
+---
+
+# 7. REGLAS PARA CURSOR / AGENTES IA
+
+# REGLAS ABSOLUTAS
+
+## NO crear módulos por especialidad
+
+---
+
+## NO duplicar entidades clínicas
+
+---
+
+## NO introducir microservicios
+
+---
+
+## NO introducir cloud obligatorio
+
+---
+
+## NO romper offline-first
+
+---
+
+## NO agregar features sin vertical slice completa
+
+---
+
+## TODA funcionalidad debe incluir:
+
+* UI
+* Application
+* Domain
+* Infrastructure
+* Persistencia
+* Auditoría
+* Validación
+* Tests
+
+---
+
+# 8. CRITERIOS DE CALIDAD
+
+Toda fase debe validar:
+
+* compilación limpia,
+* tests verdes,
+* migraciones funcionales,
+* startup estable,
+* rollback seguro,
+* auditoría funcional.
+
+---
+
+# 9. VISIÓN FINAL
+
+ClinicOS evolucionará hacia:
+
+# “Compliance-grade Offline Clinical Platform”
+
+con:
+
+* motor clínico único,
+* arquitectura extensible,
+* cumplimiento demostrable,
+* seguridad empresarial,
+* operación autónoma,
+* enfoque hospitalario escalable.
+
+El objetivo NO es competir inicialmente contra grandes suites cloud.
+
+El objetivo es dominar:
+
+* offline-first,
+* compliance,
+* resiliencia,
+* autonomía clínica.
+
+---

@@ -1,0 +1,17 @@
+node_modules/
+Output/
+publish/
+temp_publish/
+temp_publish_test/
+dist-rc1/
+tools/pgsql-portable/
+bin/
+obj/
+.vs/
+.vscode/
+*.dll
+*.pdb
+*.exe
+*.trx
+
+.fake

@@ -1,0 +1,75 @@
+<Page x:Class="OS.Presentation.UI.Views.AuthorizedPersonnelPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      Title="Page_Personnel_Title">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,20">
+            <TextBlock Tag="Page_Personnel_Title" FontSize="28" FontWeight="Bold"/>
+            <StackPanel Orientation="Horizontal" Margin="20,0,0,0" VerticalAlignment="Center">
+                <ui:Button x:Name="RefreshButton" Tag="Common_Refresh" Margin="0,0,10,0" Click="RefreshButton_Click"/>
+                <ui:Button x:Name="ToggleCreateButton" Tag="Page_Personnel_AddNew" Click="ToggleCreatePanel_Click"/>
+            </StackPanel>
+        </StackPanel>
+        <ui:Card x:Name="CreateCard" Grid.Row="1" Visibility="Collapsed" Margin="0,0,0,20">
+            <StackPanel>
+                <TextBlock Tag="Page_Personnel_CreateTitle" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1.5*"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Grid.Row="0" Grid.Column="0" Tag="Page_Personnel_User" Opacity="0.7"/>
+                    <ComboBox x:Name="UserComboBox" Grid.Row="0" Grid.Column="1" DisplayMemberPath="Username" SelectedValuePath="Id"/>
+                    <TextBlock Grid.Row="1" Grid.Column="0" Tag="Page_Personnel_EmployeeNumber" Opacity="0.7"/>
+                    <TextBox x:Name="EmployeeNumberTextBox" Grid.Row="1" Grid.Column="1"/>
+                    <TextBlock Grid.Row="2" Grid.Column="0" Tag="Page_Personnel_Department" Opacity="0.7"/>
+                    <TextBox x:Name="DepartmentTextBox" Grid.Row="2" Grid.Column="1"/>
+                    <TextBlock Grid.Row="3" Grid.Column="0" Tag="Page_Personnel_Position" Opacity="0.7"/>
+                    <TextBox x:Name="PositionTextBox" Grid.Row="3" Grid.Column="1"/>
+                    <TextBlock Grid.Row="4" Grid.Column="0" Tag="Page_Personnel_HireDate" Opacity="0.7"/>
+                    <DatePicker x:Name="HireDatePicker" Grid.Row="4" Grid.Column="1"/>
+                    <TextBlock Grid.Row="5" Grid.Column="0" Tag="Page_Personnel_Notes" Opacity="0.7"/>
+                    <TextBox x:Name="NotesTextBox" Grid.Row="5" Grid.Column="1" AcceptsReturn="True" Height="80" TextWrapping="Wrap"/>
+                </Grid>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,15,0,0">
+                    <ui:Button x:Name="CreatePersonnelButton" Tag="Common_Create" Click="CreatePersonnelButton_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </ui:Card>
+        <ui:Card Grid.Row="2">
+            <StackPanel>
+                <TextBlock Tag="Page_Personnel_Directory" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                <DataGrid x:Name="PersonnelDataGrid" AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single" CanUserAddRows="False" CanUserDeleteRows="False" Height="360" Loaded="PersonnelDataGrid_Loaded">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Col_User" Binding="{Binding Username}" Width="150"/>
+                        <DataGridTextColumn Header="Col_Email" Binding="{Binding Email}" Width="200"/>
+                        <DataGridTextColumn Header="Col_EmployeeNumber" Binding="{Binding EmployeeNumber}" Width="130"/>
+                        <DataGridTextColumn Header="Col_Department" Binding="{Binding Department}" Width="120"/>
+                        <DataGridTextColumn Header="Col_Position" Binding="{Binding Position}" Width="120"/>
+                        <DataGridTextColumn Header="Col_Status" Binding="{Binding Status}" Width="100"/>
+                        <DataGridTextColumn Header="Col_HireDate" Binding="{Binding HireDate, StringFormat=d}" Width="120"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,15,0,0">
+                    <ui:Button x:Name="ActivateButton" Tag="Page_Personnel_Activate" Click="ActivateButton_Click" Margin="0,0,10,0"/>
+                    <ui:Button x:Name="DeactivateButton" Tag="Page_Personnel_Deactivate" Click="DeactivateButton_Click" Margin="0,0,10,0"/>
+                    <ui:Button x:Name="SuspendButton" Tag="Page_Personnel_Suspend" Click="SuspendButton_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </ui:Card>
+    </Grid>
+</Page>

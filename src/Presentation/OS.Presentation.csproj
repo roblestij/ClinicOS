@@ -1,0 +1,212 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>$(ProductName)</AssemblyName>
+    <RootNamespace>OS.Presentation</RootNamespace>
+    <Nullable>enable</Nullable>
+    
+    <!-- Application Name per Configuration -->
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_MX_Demo_ES'">ClinicOS_MX_Demo</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_MX_Admin_ES'">ClinicOS_MX_Admin</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_MX_Full_ES'">ClinicOS_MX_Full</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_USA_Demo_EN'">ClinicOS_USA_Demo</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_USA_Admin_EN'">ClinicOS_USA_Admin</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_USA_Full_EN'">ClinicOS_USA_Full</ProductName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_MX_Demo_ES'">ClinicOS_MX_Demo</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_MX_Admin_ES'">ClinicOS_MX_Admin</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_MX_Full_ES'">ClinicOS_MX_Full</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_USA_Demo_EN'">ClinicOS_USA_Demo</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_USA_Admin_EN'">ClinicOS_USA_Admin</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_USA_Full_EN'">ClinicOS_USA_Full</AssemblyName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Full_ES'">ClinicOS</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Demo_ES'">ClinicOS_Demo</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Full_EN'">ClinicOS</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Demo_EN'">ClinicOS_Demo</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Admin_ES'">ClinicOS_Admin</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Admin_EN'">ClinicOS_Admin</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_User_ES'">ClinicOS_User</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_User_EN'">ClinicOS_User</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Free_ES'">ClinicOS_Free</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Free_EN'">ClinicOS_Free</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Comercial'">ClinicOS</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'ClinicOS_Developer'">ClinicOS_Developer</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'CommerceOS_Full_ES'">CommerceOS</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'CommerceOS_Demo_ES'">CommerceOS_Demo</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'CommerceOS_Full_EN'">CommerceOS</ProductName>
+    <ProductName Condition="'$(Configuration)' == 'CommerceOS_Demo_EN'">CommerceOS_Demo</ProductName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_Demo_ES'">ClinicOS_Demo_ES</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_Demo_EN'">ClinicOS_Demo_EN</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_Admin_ES'">ClinicOS_Admin_ES</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_Admin_EN'">ClinicOS_Admin_EN</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_User_ES'">ClinicOS_User_ES</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_User_EN'">ClinicOS_User_EN</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_Free_ES'">ClinicOS_Free_ES</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_Free_EN'">ClinicOS_Free_EN</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_Comercial'">ClinicOS_Comercial</AssemblyName>
+    <AssemblyName Condition="'$(Configuration)' == 'ClinicOS_Developer'">ClinicOS_Developer</AssemblyName>
+    
+    <ApplicationManifest>app.manifest.xml</ApplicationManifest>
+    <StartupObject>OS.Presentation.App</StartupObject>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <ApplicationManifest></ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Infrastructure\OS.Infrastructure.csproj" />
+    <ProjectReference Include="..\Core\Application\OS.Application.csproj" />
+    <ProjectReference Include="..\Core\Domain\OS.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- WPF UI (Fluent Design) -->
+    <PackageReference Include="WPF-UI" Version="3.0.4" />
+    <PackageReference Include="WPF-UI.Tray" Version="3.0.4" />
+        
+    <!-- Lottie Animations -->
+    <PackageReference Include="LottieSharp" Version="2.4.0" />
+    <PackageReference Include="SkiaSharp" Version="2.88.8" />
+    <PackageReference Include="SkiaSharp.Views.WPF" Version="2.88.8" />
+    
+    <!-- MVVM -->
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+    
+    <!-- Theme Management -->
+    <PackageReference Include="ThemeManager" Version="11.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="..\..\assets\**\*" Link="assets\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="..\..\assets\demo_data\*.json" Link="assets\demo_data\%(Filename)%(Extension)" />
+    <!-- Clave pública RSA-4096 movida a Infrastructure (ver OS.Infrastructure.csproj) -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <!-- Certificado PUBLICO V2: copiar desde %ProgramData% en pipeline; no versionar PFX -->
+    <None Include="..\..\installer-assets\public-certificates\ClinicOS_LicenseSigning_V2.cer" Condition="Exists('..\..\installer-assets\public-certificates\ClinicOS_LicenseSigning_V2.cer')" Link="certificates\ClinicOS_LicenseSigning_V2.cer" CopyToOutputDirectory="PreserveNewest" />
+    <!-- PostgreSQL binary integrity hash: copiar desde Infrastructure -->
+    <None Include="..\Infrastructure\Database\pg_bin\binaries.sha256" Condition="Exists('..\Infrastructure\Database\pg_bin\binaries.sha256')" Link="Database\bin\binaries.sha256" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <Target Name="ValidatePostgresPortableForDistributablePublish" BeforeTargets="Publish" Condition="'$(Configuration)' != 'Debug' And '$(Configuration)' != 'Release'">
+    <Error Condition="!Exists('..\Infrastructure\Database\pg_bin\postgres.exe')" Text="PostgreSQL portable is incomplete: src\Infrastructure\Database\pg_bin\postgres.exe is required before publishing distributable executables." />
+    <Error Condition="!Exists('..\Infrastructure\Database\pg_bin\pg_isready.exe')" Text="PostgreSQL portable is incomplete: src\Infrastructure\Database\pg_bin\pg_isready.exe is required before publishing distributable executables." />
+    <Error Condition="!Exists('..\Infrastructure\Database\pg_data\PG_VERSION')" Text="PostgreSQL template data is incomplete: src\Infrastructure\Database\pg_data\PG_VERSION is required before publishing distributable executables." />
+  </Target>
+
+ <PropertyGroup Condition="'$(PublishDir)' != '' And $(PublishDir.Contains('Version_Demo'))">
+    <DefineConstants>$(DefineConstants);DEMO_VERSION;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(PublishDir)' != '' And $(PublishDir.Contains('Produccion_Comercial'))">
+    <DefineConstants>$(DefineConstants);LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_MX_Demo_ES'">
+    <DefineConstants>$(DefineConstants);CLINICOS;DEMO_VERSION;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_MX_Full_ES'">
+    <DefineConstants>$(DefineConstants);CLINICOS;USER_VERSION;LICENSE_REQUIRED;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_MX_Admin_ES'">
+    <DefineConstants>$(DefineConstants);CLINICOS;ADMIN_VERSION;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_Demo_ES'">
+    <DefineConstants>$(DefineConstants);CLINICOS;DEMO_VERSION;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_Demo_EN'">
+    <DefineConstants>$(DefineConstants);CLINICOS;DEMO_VERSION;LANG_EN</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_Admin_ES'">
+    <DefineConstants>$(DefineConstants);CLINICOS;ADMIN_VERSION;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_Admin_EN'">
+    <DefineConstants>$(DefineConstants);CLINICOS;ADMIN_VERSION;LANG_EN</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_User_ES'">
+    <DefineConstants>$(DefineConstants);CLINICOS;USER_VERSION;LICENSE_REQUIRED;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_User_EN'">
+    <DefineConstants>$(DefineConstants);CLINICOS;USER_VERSION;LICENSE_REQUIRED;LANG_EN</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_Free_ES'">
+    <DefineConstants>$(DefineConstants);CLINICOS;LICENSE_REQUIRED;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_Free_EN'">
+    <DefineConstants>$(DefineConstants);CLINICOS;LICENSE_REQUIRED;LANG_EN</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_Comercial'">
+    <DefineConstants>$(DefineConstants);CLINICOS;LICENSE_REQUIRED;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'ClinicOS_Developer'">
+    <DefineConstants>$(DefineConstants);CLINICOS;LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'CommerceOS_Full_ES'">
+    <DefineConstants>$(DefineConstants);LANG_ES</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(DefineConstants)' != '' and $(DefineConstants.Contains('CLINICOS_BUILD_LAN_ADMIN'))">
+    <ProductName>ClinicOS_LAN_Admin</ProductName>
+    <AssemblyName>ClinicOS_LAN_Admin</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DefineConstants)' != '' and $(DefineConstants.Contains('CLINICOS_BUILD_LAN_USER'))">
+    <ProductName>ClinicOS_LAN_User</ProductName>
+    <AssemblyName>ClinicOS_LAN_User</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DefineConstants)' != '' and $(DefineConstants.Contains('CLINICOS_BUILD_STANDALONE_ADMIN'))">
+    <ProductName>ClinicOS_Standalone_Admin</ProductName>
+    <AssemblyName>ClinicOS_Standalone_Admin</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DefineConstants)' != '' and $(DefineConstants.Contains('CLINICOS_BUILD_STANDALONE_USER'))">
+    <ProductName>ClinicOS_Standalone_User</ProductName>
+    <AssemblyName>ClinicOS_Standalone_User</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DefineConstants)' != '' and $(DefineConstants.Contains('CLINICOS_BUILD_DEMO'))">
+    <ProductName>ClinicOS_Demo</ProductName>
+    <AssemblyName>ClinicOS_Demo</AssemblyName>
+    <DefineConstants>$(DefineConstants);DEMO_VERSION;CLINICOS</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DefineConstants)' != '' and $(DefineConstants.Contains('CLINICOS_BUILD_DEVELOPER'))">
+    <ProductName>ClinicOS_Developer</ProductName>
+    <AssemblyName>ClinicOS_Developer</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Localization\Strings.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Localization\Strings.en.resx">
+      <DependentUpon>Strings.resx</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <!-- Exclusion: LocalizationDemoWindow is a demo-only window for testing localization functionality. 
+       Excluded from compilation in production builds to avoid MarkupExtension resolution errors. 
+       File is preserved in repo for future reference and testing purposes. -->
+  <ItemGroup>
+    <Compile Remove="UI\Views\LocalizationDemoWindow.xaml.cs" />
+    <Page Remove="UI\Views\LocalizationDemoWindow.xaml" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,82 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="OS.Tests" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <AssemblyName>OS.Infrastructure</AssemblyName>
+    <RootNamespace>OS.Infrastructure</RootNamespace>
+    <IsAotCompatible>true</IsAotCompatible>
+    <Nullable>enable</Nullable>
+    <NoWarn>IL2026;IL2091;IL2095;IL3050;CA1416</NoWarn>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+    <ProjectReference Include="..\Core\Application\OS.Application.csproj" />
+    <ProjectReference Include="..\Core\Domain\OS.Domain.csproj" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <None Include="..\..\assets\migration-profiles\*.json" Link="migration-profiles\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Database files excluded to avoid file locking issues during build. These are deployed separately via installers. -->
+    <!-- <None Include="Database\pg_bin\**\*" Exclude="Database\pg_bin\**\pgAdmin 4\**\*;Database\pg_bin\**\__pycache__\**\*">
+      <Link>Database\bin\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None> -->
+    <!-- <None Include="Database\pg_data\**\*">
+      <Link>Database\pg_data\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None> -->
+    <!-- <None Include="..\..\tools\pgsql-portable\**\*" Exclude="..\..\tools\pgsql-portable\**\pgAdmin 4\**\*">
+      <Link>Database\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None> -->
+  </ItemGroup>
+
+  <!-- Recursos embebidos para seguridad -->
+  <ItemGroup>
+    <EmbeddedResource Include="Security\Resources\public_key.pem" Link="Resources\public_key.pem" />
+  </ItemGroup>
+
+  <Target Name="ValidatePostgresPortableForPublish" BeforeTargets="Publish">
+    <Error Condition="!Exists('Database\pg_bin\postgres.exe')" Text="PostgreSQL portable is incomplete: Database\pg_bin\postgres.exe is required before publishing distributable executables." />
+    <Error Condition="!Exists('Database\pg_bin\pg_isready.exe')" Text="PostgreSQL portable is incomplete: Database\pg_bin\pg_isready.exe is required before publishing distributable executables." />
+    <Error Condition="!Exists('Database\pg_data\PG_VERSION')" Text="PostgreSQL template data is incomplete: Database\pg_data\PG_VERSION is required before publishing distributable executables." />
+  </Target>
+
+  <ItemGroup>
+    <!-- Entity Framework Core -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.0" />
+    <PackageReference Include="MySqlConnector" Version="2.5.0" />
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="8.0.1" />
+    
+    <!-- Security -->
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+    
+    <!-- Logging -->
+    <PackageReference Include="Serilog" Version="3.1.1" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.0" />
+    <PackageReference Include="Serilog.Sinks.Debug" Version="2.0.0" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="8.0.0" />
+    
+    <!-- IoC -->
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="8.0.0" />
+  </ItemGroup>
+</Project>

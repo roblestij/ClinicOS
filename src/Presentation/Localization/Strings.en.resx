@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Title" xml:space="preserve"><value>ClinicOS</value></data>
+  <data name="Menu_Dashboard" xml:space="preserve"><value>Clinical dashboard</value></data>
+  <data name="Menu_Patients" xml:space="preserve"><value>Patients</value></data>
+  <data name="Menu_Appointments" xml:space="preserve"><value>Appointments</value></data>
+  <data name="Menu_MedicalRecords" xml:space="preserve"><value>Medical records</value></data>
+  <data name="Menu_LabOrders" xml:space="preserve"><value>Lab orders</value></data>
+  <data name="Menu_ImagingOrders" xml:space="preserve"><value>Imaging orders</value></data>
+  <data name="Menu_Reception" xml:space="preserve"><value>Reception</value></data>
+  <data name="Menu_ARCOManagement" xml:space="preserve"><value>ARCO / Data rights</value></data>
+  <data name="Menu_PatientChart" xml:space="preserve"><value>Patient chart</value></data>
+  <data name="Menu_Reports" xml:space="preserve"><value>Reports</value></data>
+  <data name="Menu_AuthorizedPersonnel" xml:space="preserve"><value>Authorized personnel</value></data>
+  <data name="Menu_DeviceManagement" xml:space="preserve"><value>Devices</value></data>
+  <data name="Menu_LegacyMigration" xml:space="preserve"><value>Migration</value></data>
+  <data name="Menu_Interoperability" xml:space="preserve"><value>Interoperability</value></data>
+  <data name="Menu_ClinicalEncounter" xml:space="preserve"><value>Clinical encounter</value></data>
+  <data name="Menu_SpecialtyProfiles" xml:space="preserve"><value>Specialty profiles</value></data>
+  <data name="Menu_ClinicalTemplates" xml:space="preserve"><value>Clinical templates</value></data>
+  <data name="Menu_Surgery" xml:space="preserve"><value>Surgery</value></data>
+  <data name="Menu_SpecialtyMarketplace" xml:space="preserve"><value>Specialty marketplace</value></data>
+  <data name="Menu_ClinicalRiskDashboard" xml:space="preserve"><value>Clinical risk dashboard</value></data>
+  <data name="Menu_OutcomeTracking" xml:space="preserve"><value>Outcome tracking</value></data>
+  <data name="Menu_ExecutiveDashboard" xml:space="preserve"><value>Executive dashboard</value></data>
+  <data name="Menu_Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Menu_Logout" xml:space="preserve"><value>Sign out</value></data>
+  <data name="Banner_ReadOnly" xml:space="preserve"><value>Read-only mode active due to expiration</value></data>
+  <data name="Banner_Demo" xml:space="preserve"><value>Demo mode — read only</value></data>
+  <data name="Common_Validate" xml:space="preserve"><value>Validate</value></data>
+  <data name="Common_Import" xml:space="preserve"><value>Import</value></data>
+  <data name="Common_Browse" xml:space="preserve"><value>Browse</value></data>
+  <data name="Common_Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Common_Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Common_Accept" xml:space="preserve"><value>Accept</value></data>
+  <data name="Common_Create" xml:space="preserve"><value>Create</value></data>
+  <data name="Common_Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Common_Resolve" xml:space="preserve"><value>Resolve</value></data>
+  <data name="Common_Ignore" xml:space="preserve"><value>Ignore</value></data>
+  <data name="Common_Load" xml:space="preserve"><value>Load</value></data>
+  <data name="Common_Print" xml:space="preserve"><value>Print</value></data>
+  <data name="Col_Created" xml:space="preserve"><value>Created</value></data>
+  <data name="Col_Type" xml:space="preserve"><value>Type</value></data>
+  <data name="Col_Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Col_Message" xml:space="preserve"><value>Message</value></data>
+  <data name="Col_DateTime" xml:space="preserve"><value>Date/Time</value></data>
+  <data name="Col_OperatingRoom" xml:space="preserve"><value>Operating room</value></data>
+  <data name="Col_Surgeon" xml:space="preserve"><value>Surgeon</value></data>
+  <data name="Col_Patient" xml:space="preserve"><value>Patient</value></data>
+  <data name="Page_Dashboard_Title" xml:space="preserve"><value>Clinical dashboard</value></data>
+  <data name="Page_Dashboard_HighRisk" xml:space="preserve"><value>High-risk patients</value></data>
+  <data name="Page_Dashboard_FollowUps" xml:space="preserve"><value>Pending follow-ups</value></data>
+  <data name="Page_Dashboard_ActiveAlerts" xml:space="preserve"><value>Active clinical alerts</value></data>
+  <data name="Page_Dashboard_NoControl" xml:space="preserve"><value>Without control</value></data>
+  <data name="Page_Dashboard_RecentAlerts" xml:space="preserve"><value>Recent alerts</value></data>
+  <data name="Page_Reception_Title" xml:space="preserve"><value>Reception and triage</value></data>
+  <data name="Page_ARCOManagement_Title" xml:space="preserve"><value>ARCO and data rights management</value></data>
+  <data name="Page_PatientChart_Title" xml:space="preserve"><value>Patient chart</value></data>
+  <data name="Page_PatientChart_ActiveAlerts" xml:space="preserve"><value>Active alerts</value></data>
+  <data name="Page_PatientChart_FollowUps" xml:space="preserve"><value>Pending follow-ups</value></data>
+  <data name="Page_PatientChart_Problems" xml:space="preserve"><value>Active problems</value></data>
+  <data name="Page_PatientChart_Allergies" xml:space="preserve"><value>Allergies</value></data>
+  <data name="Page_PatientChart_Chronic" xml:space="preserve"><value>Chronic conditions</value></data>
+  <data name="Page_ClinicalEncounter_Title" xml:space="preserve"><value>Clinical encounter</value></data>
+  <data name="Page_ClinicalEncounter_Load" xml:space="preserve"><value>Load encounter</value></data>
+  <data name="Page_ClinicalEncounter_Alerts" xml:space="preserve"><value>Active clinical alerts</value></data>
+  <data name="Page_ClinicalEncounter_Prescription" xml:space="preserve"><value>Prescription validation</value></data>
+  <data name="Page_ClinicalEncounter_Specialty" xml:space="preserve"><value>Specialty runtime</value></data>
+  <data name="Page_ClinicalEncounter_SaveFields" xml:space="preserve"><value>Save fields</value></data>
+  <data name="Page_ClinicalEncounter_PrintNote" xml:space="preserve"><value>Print note</value></data>
+  <data name="Page_Surgery_Title" xml:space="preserve"><value>Surgical schedule</value></data>
+  <data name="Page_Surgery_Subtitle" xml:space="preserve"><value>Upcoming surgeries for the selected day.</value></data>
+  <data name="Page_Templates_Title" xml:space="preserve"><value>Clinical templates</value></data>
+  <data name="Page_Specialty_Title" xml:space="preserve"><value>Specialty profiles</value></data>
+  <data name="Page_Migration_Title" xml:space="preserve"><value>Data migration</value></data>
+  <data name="Page_Migration_SourceType" xml:space="preserve"><value>Source type</value></data>
+  <data name="Page_Migration_Entity" xml:space="preserve"><value>Entity</value></data>
+  <data name="Page_Migration_FilePath" xml:space="preserve"><value>File path</value></data>
+  <data name="Page_Migration_Connection" xml:space="preserve"><value>Connection string</value></data>
+  <data name="Page_Migration_Status" xml:space="preserve"><value>Migration status</value></data>
+  <data name="Page_Migration_Ready" xml:space="preserve"><value>Ready to validate or import data.</value></data>
+  <data name="Page_Migration_Details" xml:space="preserve"><value>Details</value></data>
+  <data name="Page_Migration_Profile" xml:space="preserve"><value>Source profile</value></data>
+  <data name="Page_Device_Title" xml:space="preserve"><value>Device management</value></data>
+  <data name="Page_Device_ActionReason" xml:space="preserve"><value>Action reason</value></data>
+  <data name="Page_Device_LicenseExpiry" xml:space="preserve"><value>License expiry</value></data>
+  <data name="Page_Device_AdminDevice" xml:space="preserve"><value>Admin device</value></data>
+  <data name="Page_Device_SelectHint" xml:space="preserve"><value>Select one pending or active device.</value></data>
+  <data name="Page_Device_Registered" xml:space="preserve"><value>Registered devices</value></data>
+  <data name="Page_Device_Authorize" xml:space="preserve"><value>Authorize</value></data>
+  <data name="Page_Device_Deny" xml:space="preserve"><value>Deny</value></data>
+  <data name="Page_Device_Suspend" xml:space="preserve"><value>Suspend</value></data>
+  <data name="Page_Device_Revoke" xml:space="preserve"><value>Revoke</value></data>
+  <data name="Page_Device_Reactivate" xml:space="preserve"><value>Reactivate</value></data>
+  <data name="Page_Personnel_Title" xml:space="preserve"><value>Authorized personnel</value></data>
+  <data name="Page_Personnel_AddNew" xml:space="preserve"><value>Add new</value></data>
+  <data name="Page_Personnel_CreateTitle" xml:space="preserve"><value>Create authorized personnel</value></data>
+  <data name="Page_Personnel_Directory" xml:space="preserve"><value>Personnel directory</value></data>
+  <data name="Page_Personnel_Activate" xml:space="preserve"><value>Activate</value></data>
+  <data name="Page_Personnel_Deactivate" xml:space="preserve"><value>Deactivate</value></data>
+  <data name="Error_ReadOnlyMode" xml:space="preserve"><value>Read-only mode is active. Changes are not allowed.</value></data>
+  <data name="Error_AccessDenied" xml:space="preserve"><value>Access denied for this edition.</value></data>
+  <data name="Error_NavigationTargetMissing" xml:space="preserve"><value>Navigation target '{0}' is not connected.</value></data>
+  <data name="Error_ValidationRequired" xml:space="preserve"><value>Please complete required fields.</value></data>
+  <data name="Session_Expired" xml:space="preserve"><value>Session expired due to inactivity.</value></data>
+  <data name="Session_Expired_Title" xml:space="preserve"><value>Session expired</value></data>
+  <data name="License_Pin_Title" xml:space="preserve"><value>License PIN</value></data>
+  <data name="License_Pin_Prompt" xml:space="preserve"><value>Enter your 6-digit license PIN:</value></data>
+  <data name="License_Pin_Invalid" xml:space="preserve"><value>PIN must be at least 6 numeric digits.</value></data>
+  <data name="License_Pin_InvalidTitle" xml:space="preserve"><value>Invalid PIN</value></data>
+  <data name="PatientDialog_Edit" xml:space="preserve"><value>Edit patient</value></data>
+  <data name="License_Admin_Title" xml:space="preserve"><value>License administration</value></data>
+  <data name="License_Tab_Pending" xml:space="preserve"><value>Pending requests</value></data>
+  <data name="License_Tab_Distributed" xml:space="preserve"><value>Distributed licenses</value></data>
+  <data name="License_Approve" xml:space="preserve"><value>Approve</value></data>
+  <data name="License_Deny" xml:space="preserve"><value>Deny</value></data>
+  <data name="Migration_Source_Csv" xml:space="preserve"><value>CSV file</value></data>
+  <data name="Migration_Source_Excel" xml:space="preserve"><value>Excel file</value></data>
+  <data name="Migration_Source_PostgreSQL" xml:space="preserve"><value>PostgreSQL</value></data>
+  <data name="Migration_Source_SqlServer" xml:space="preserve"><value>SQL Server</value></data>
+  <data name="Migration_Source_MySQL" xml:space="preserve"><value>MySQL</value></data>
+  <data name="Migration_Source_Sqlite" xml:space="preserve"><value>SQLite</value></data>
+  <data name="Migration_Integrity_Hash" xml:space="preserve"><value>Integrity hash (SHA-256): {0}</value></data>
+  <data name="Migration_Job_Id" xml:space="preserve"><value>Traceability job ID: {0}</value></data>
+  <data name="Migration_Recent_Jobs" xml:space="preserve"><value>Recent migrations:</value></data>
+  <data name="Migration_SelectFile_Title" xml:space="preserve"><value>Select migration source file</value></data>
+  <data name="Migration_Validating" xml:space="preserve"><value>Validating...</value></data>
+  <data name="Migration_Importing" xml:space="preserve"><value>Importing...</value></data>
+  <data name="Migration_Validation_Title" xml:space="preserve"><value>Validation</value></data>
+  <data name="Migration_Error_SelectCsv" xml:space="preserve"><value>Select a valid CSV file first.</value></data>
+  <data name="Migration_Error_SelectExcel" xml:space="preserve"><value>Select a valid Excel file first.</value></data>
+  <data name="Migration_Error_Connection" xml:space="preserve"><value>Enter a valid database connection string.</value></data>
+  <data name="Migration_Validation_Success" xml:space="preserve"><value>Validation successful.</value></data>
+  <data name="Migration_Validation_Failed" xml:space="preserve"><value>Validation failed.</value></data>
+  <data name="Migration_Excel_Validate_Hint" xml:space="preserve"><value>Excel validation is available during import.</value></data>
+  <data name="Migration_Excel_Validate_Detail" xml:space="preserve"><value>Excel validation runs during import to preserve file structure.</value></data>
+  <data name="Migration_Db_Validation_Complete" xml:space="preserve"><value>Database connection validation completed.</value></data>
+  <data name="Migration_Db_Validation_Detail" xml:space="preserve"><value>Connection string is configured. Source: {0}. Use Import to verify data.</value></data>
+  <data name="Migration_Import_Success" xml:space="preserve"><value>Import completed.</value></data>
+  <data name="Migration_Import_WithErrors" xml:space="preserve"><value>Import completed with errors.</value></data>
+  <data name="Migration_Import_Failed" xml:space="preserve"><value>Import failed.</value></data>
+  <data name="Migration_Import_Result" xml:space="preserve"><value>Success: {0}&#xA;Total: {1}&#xA;Imported: {2}&#xA;Skipped: {3}&#xA;Failed: {4}&#xA;</value></data>
+  <data name="Migration_Invalid_Records" xml:space="preserve"><value>Invalid records: {0}, valid: {1}.</value></data>
+  <data name="Migration_Row_Error" xml:space="preserve"><value>Row {0}: {1}</value></data>
+  <data name="Col_Id" xml:space="preserve"><value>ID</value></data>
+  <data name="Col_Computer" xml:space="preserve"><value>Computer</value></data>
+  <data name="Col_Hwid" xml:space="preserve"><value>HWID</value></data>
+  <data name="Col_FirstSeen" xml:space="preserve"><value>First seen</value></data>
+  <data name="Col_LastSeen" xml:space="preserve"><value>Last seen</value></data>
+  <data name="Col_LicenseExpiry" xml:space="preserve"><value>License expiry</value></data>
+  <data name="ImportEntity_Patients" xml:space="preserve"><value>Patients</value></data>
+  <data name="ImportEntity_Users" xml:space="preserve"><value>Users</value></data>
+  <data name="ImportEntity_MedicalRecords" xml:space="preserve"><value>Medical records</value></data>
+  <data name="ImportEntity_Appointments" xml:space="preserve"><value>Appointments</value></data>
+  <data name="ImportEntity_Inventory" xml:space="preserve"><value>Inventory</value></data>
+  <data name="ImportEntity_Billing" xml:space="preserve"><value>Billing</value></data>
+  <data name="ImportEntity_Laboratory" xml:space="preserve"><value>Laboratory</value></data>
+  <data name="ImportEntity_Imaging" xml:space="preserve"><value>Imaging</value></data>
+  <data name="Login_WindowTitle" xml:space="preserve"><value>ClinicOS - Sign in</value></data>
+  <data name="Login_Brand" xml:space="preserve"><value>ClinicOS</value></data>
+  <data name="Login_Subtitle" xml:space="preserve"><value>Secure clinical management</value></data>
+  <data name="Login_Username" xml:space="preserve"><value>Username</value></data>
+  <data name="Login_Password" xml:space="preserve"><value>Password</value></data>
+  <data name="Login_UsernamePlaceholder" xml:space="preserve"><value>Enter username</value></data>
+  <data name="Login_PasswordPlaceholder" xml:space="preserve"><value>Enter password</value></data>
+  <data name="Login_SignIn" xml:space="preserve"><value>Sign in</value></data>
+  <data name="Login_DemoWarning" xml:space="preserve"><value>Demo mode: read only</value></data>
+  <data name="Login_Compliance_Hipaa" xml:space="preserve"><value>HIPAA safeguards</value></data>
+  <data name="Login_Compliance_Lfpdppp" xml:space="preserve"><value>LFPDPPP safeguards</value></data>
+  <data name="Login_Encryption" xml:space="preserve"><value>AES-256 encryption | Hardware-bound</value></data>
+  <data name="Login_Error_Invalid" xml:space="preserve"><value>Invalid credentials</value></data>
+  <data name="Login_Error_Generic" xml:space="preserve"><value>Error: {0}</value></data>
+  <data name="Splash_Title" xml:space="preserve"><value>ClinicOS</value></data>
+  <data name="Splash_Initializing" xml:space="preserve"><value>Initializing system...</value></data>
+  <data name="Splash_SelectLicense" xml:space="preserve"><value>Select license file</value></data>
+  <data name="Splash_LicenseImportError" xml:space="preserve"><value>License import error: {0}</value></data>
+  <data name="Splash_LicenseTitle" xml:space="preserve"><value>License</value></data>
+  <data name="Page_Patients_Title" xml:space="preserve"><value>Patients</value></data>
+  <data name="Page_Patients_Search" xml:space="preserve"><value>Search patients...</value></data>
+  <data name="Page_Patients_Add" xml:space="preserve"><value>Add patient</value></data>
+  <data name="Page_Patients_All" xml:space="preserve"><value>All</value></data>
+  <data name="Page_Patients_Active" xml:space="preserve"><value>Active</value></data>
+  <data name="Page_Patients_Blocked" xml:space="preserve"><value>Blocked</value></data>
+  <data name="Col_Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Col_Actions" xml:space="preserve"><value>Actions</value></data>
+  <data name="Col_Blocked" xml:space="preserve"><value>Blocked</value></data>
+  <data name="Page_Settings_ViewPrivacy" xml:space="preserve"><value>View privacy notice</value></data>
+  <data name="Page_Settings_ViewEula" xml:space="preserve"><value>View EULA</value></data>
+  <data name="Page_Settings_ViewDisclaimer" xml:space="preserve"><value>View disclaimer</value></data>
+  <data name="Page_Products_Title" xml:space="preserve"><value>Products</value></data>
+  <data name="Page_Products_Search" xml:space="preserve"><value>Search products...</value></data>
+  <data name="Page_Products_Add" xml:space="preserve"><value>Add product</value></data>
+  <data name="Col_Code" xml:space="preserve"><value>Code</value></data>
+  <data name="Col_Category" xml:space="preserve"><value>Category</value></data>
+  <data name="Col_Price" xml:space="preserve"><value>Price</value></data>
+  <data name="Col_Stock" xml:space="preserve"><value>Stock</value></data>
+  <data name="Col_MinStock" xml:space="preserve"><value>Min.</value></data>
+  <data name="Col_Active" xml:space="preserve"><value>Active</value></data>
+  <data name="Page_Products_StockAlertTitle" xml:space="preserve"><value>Low stock alert</value></data>
+  <data name="Page_Products_StockAlertMessage" xml:space="preserve"><value>Some products are below minimum stock level.</value></data>
+  <data name="Page_Settings_Title" xml:space="preserve"><value>Settings</value></data>
+  <data name="Page_Settings_Compliance" xml:space="preserve"><value>Compliance and security</value></data>
+  <data name="Page_Settings_Framework" xml:space="preserve"><value>Compliance framework</value></data>
+  <data name="Page_Settings_Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Page_Settings_AutoLogout" xml:space="preserve"><value>Auto-logout (minutes)</value></data>
+  <data name="Page_Settings_Encryption" xml:space="preserve"><value>Data encryption</value></data>
+  <data name="Page_Settings_EncryptionValue" xml:space="preserve"><value>AES-256 (enabled)</value></data>
+  <data name="Page_Settings_Audit" xml:space="preserve"><value>Audit logging</value></data>
+  <data name="Page_Settings_PrivacyVersion" xml:space="preserve"><value>Privacy notice version</value></data>
+  <data name="Page_Settings_License" xml:space="preserve"><value>License status</value></data>
+  <data name="Page_Settings_Fingerprint" xml:space="preserve"><value>Machine fingerprint</value></data>
+  <data name="Page_Settings_LicenseMessage" xml:space="preserve"><value>License message</value></data>
+  <data name="Page_Settings_LegalDocs" xml:space="preserve"><value>Legal documents</value></data>
+  <data name="Page_Settings_SystemInfo" xml:space="preserve"><value>System information</value></data>
+  <data name="Page_Settings_Version" xml:space="preserve"><value>ClinicOS v1.0.0</value></data>
+  <data name="Page_Settings_Build" xml:space="preserve"><value>Build: native AOT x64</value></data>
+  <data name="Page_Personnel_User" xml:space="preserve"><value>User</value></data>
+  <data name="Page_Personnel_EmployeeNumber" xml:space="preserve"><value>Employee number</value></data>
+  <data name="Page_Personnel_Department" xml:space="preserve"><value>Department</value></data>
+  <data name="Page_Personnel_Position" xml:space="preserve"><value>Position</value></data>
+  <data name="Page_Personnel_HireDate" xml:space="preserve"><value>Hire date</value></data>
+  <data name="Page_Personnel_Notes" xml:space="preserve"><value>Notes</value></data>
+  <data name="Page_Personnel_Suspend" xml:space="preserve"><value>Suspend</value></data>
+  <data name="Col_User" xml:space="preserve"><value>User</value></data>
+  <data name="Col_Email" xml:space="preserve"><value>Email</value></data>
+  <data name="Col_EmployeeNumber" xml:space="preserve"><value>Employee #</value></data>
+  <data name="Col_Department" xml:space="preserve"><value>Department</value></data>
+  <data name="Col_Position" xml:space="preserve"><value>Position</value></data>
+  <data name="Col_HireDate" xml:space="preserve"><value>Hire date</value></data>
+  <data name="PatientDialog_New" xml:space="preserve"><value>New patient</value></data>
+  <data name="Patient_FirstName" xml:space="preserve"><value>First name *</value></data>
+  <data name="Patient_LastName" xml:space="preserve"><value>Last name *</value></data>
+  <data name="Patient_Dob" xml:space="preserve"><value>Date of birth *</value></data>
+  <data name="Patient_Mrn" xml:space="preserve"><value>Medical record number</value></data>
+  <data name="Patient_Phone" xml:space="preserve"><value>Phone</value></data>
+  <data name="Patient_Email" xml:space="preserve"><value>Email</value></data>
+  <data name="Patient_Address" xml:space="preserve"><value>Address</value></data>
+  <data name="Patient_Notes" xml:space="preserve"><value>Notes</value></data>
+  <data name="PrivacyShield_Brand" xml:space="preserve"><value>ClinicOS</value></data>
+  <data name="Common_Loading" xml:space="preserve"><value>Loading...</value></data>
+  <data name="Common_Filter" xml:space="preserve"><value>Filter:</value></data>
+  <data name="Common_Total" xml:space="preserve"><value>Total:</value></data>
+  <data name="Common_From" xml:space="preserve"><value>From:</value></data>
+  <data name="Common_To" xml:space="preserve"><value>To:</value></data>
+  <data name="Common_Events" xml:space="preserve"><value>Events:</value></data>
+  <data name="Common_Accesses" xml:space="preserve"><value>Accesses:</value></data>
+  <data name="Common_Prints" xml:space="preserve"><value>Prints:</value></data>
+  <data name="Common_Suspicious" xml:space="preserve"><value>Suspicious:</value></data>
+  <data name="Page_Audit_Title" xml:space="preserve"><value>Immutable audit</value></data>
+  <data name="Page_Audit_Subtitle" xml:space="preserve"><value>SHA-256 audit trail for LFPDPPP, NOM-024, and HIPAA</value></data>
+  <data name="Page_OrderAlert_Title" xml:space="preserve"><value>Order alerts</value></data>
+  <data name="Page_OrderAlert_Subtitle" xml:space="preserve"><value>Cross-module alerts and labels</value></data>
+  <data name="Page_Compliance_Title" xml:space="preserve"><value>Compliance dashboard</value></data>
+  <data name="Page_Compliance_Subtitle" xml:space="preserve"><value>HIPAA and LFPDPPP monitoring</value></data>
+  <data name="Page_Compliance_Hipaa" xml:space="preserve"><value>HIPAA compliance</value></data>
+  <data name="Page_Compliance_Lfpdppp" xml:space="preserve"><value>LFPDPPP compliance</value></data>
+  <data name="Page_Compliance_Footer" xml:space="preserve"><value>ClinicOS - compliance system</value></data>
+  <data name="Hwid_Title" xml:space="preserve"><value>Device identification</value></data>
+  <data name="Hwid_Subtitle" xml:space="preserve"><value>To activate your license you need this device's unique identifier.</value></data>
+  <data name="Hwid_Label" xml:space="preserve"><value>Your hardware ID (HWID):</value></data>
+  <data name="Hwid_Loading" xml:space="preserve"><value>Loading...</value></data>
+  <data name="Hwid_Instructions" xml:space="preserve"><value>Instructions:</value></data>
+  <data name="Welcome_Title" xml:space="preserve"><value>Clinical management system</value></data>
+  <data name="Welcome_Subtitle" xml:space="preserve"><value>Welcome to the system</value></data>
+  <data name="Welcome_RegisterTitle" xml:space="preserve"><value>User registration</value></data>
+  <data name="Welcome_FullName" xml:space="preserve"><value>Full name:</value></data>
+  <data name="Welcome_Username" xml:space="preserve"><value>Username:</value></data>
+  <data name="Welcome_Email" xml:space="preserve"><value>Email:</value></data>
+  <data name="Welcome_Password" xml:space="preserve"><value>Password:</value></data>
+  <data name="Welcome_ConfirmPassword" xml:space="preserve"><value>Confirm password:</value></data>
+  <data name="Welcome_Role" xml:space="preserve"><value>Role:</value></data>
+  <data name="Welcome_Specialty" xml:space="preserve"><value>Specialty:</value></data>
+  <data name="Welcome_MedicalTitle" xml:space="preserve"><value>Medical title:</value></data>
+  <data name="Welcome_LicenseOptional" xml:space="preserve"><value>License number (optional):</value></data>
+  <data name="Welcome_PhoneOptional" xml:space="preserve"><value>Phone (optional):</value></data>
+  <data name="Welcome_Registering" xml:space="preserve"><value>Registering...</value></data>
+  <data name="Welcome_WindowTitle" xml:space="preserve"><value>Welcome - ClinicOS</value></data>
+  <data name="Welcome_Brand" xml:space="preserve"><value>ClinicOS</value></data>
+  <data name="Welcome_RegisterButton" xml:space="preserve"><value>Register</value></data>
+  <data name="Welcome_SkipButton" xml:space="preserve"><value>Skip</value></data>
+  <data name="Hwid_WindowTitle" xml:space="preserve"><value>Device identification - ClinicOS</value></data>
+  <data name="Hwid_CopyHint" xml:space="preserve"><value>Copy this code and send it to your administrator to obtain a license.</value></data>
+  <data name="Hwid_Step1" xml:space="preserve"><value>1. Copy the HWID shown above</value></data>
+  <data name="Hwid_Step2" xml:space="preserve"><value>2. Send it to the system administrator</value></data>
+  <data name="Hwid_Step3" xml:space="preserve"><value>3. Receive the license file (.key)</value></data>
+  <data name="Hwid_Step4" xml:space="preserve"><value>4. Load the file to activate ClinicOS</value></data>
+  <data name="Hwid_CopyButton" xml:space="preserve"><value>Copy HWID</value></data>
+  <data name="Hwid_ContinueButton" xml:space="preserve"><value>Continue</value></data>
+  <data name="DemoGuide_WindowTitle" xml:space="preserve"><value>Guided tour - ClinicOS</value></data>
+  <data name="DemoGuide_ProgressStep" xml:space="preserve"><value>Step {0} of {1}</value></data>
+  <data name="DemoGuide_DontShowAgain" xml:space="preserve"><value>Do not show this guided tour again</value></data>
+  <data name="DemoGuide_Previous" xml:space="preserve"><value>Previous</value></data>
+  <data name="DemoGuide_Next" xml:space="preserve"><value>Next</value></data>
+  <data name="DemoGuide_Skip" xml:space="preserve"><value>Skip</value></data>
+  <data name="DemoGuide_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="DemoGuide_Title" xml:space="preserve"><value>Guided tour</value></data>
+  <data name="DemoGuide_Progress" xml:space="preserve"><value>Progress:</value></data>
+  <data name="DemoGuide_Module" xml:space="preserve"><value>Module:</value></data>
+  <data name="DemoGuide_Function" xml:space="preserve"><value>Function:</value></data>
+  <data name="DemoGuide_Description" xml:space="preserve"><value>Description:</value></data>
+  <data name="DemoGuide_Hint" xml:space="preserve"><value>Follow these steps to get familiar with the system.</value></data>
+  <data name="Privacy_Notice_Title" xml:space="preserve"><value>Privacy notice</value></data>
+  <data name="Privacy_Notice_Subtitle" xml:space="preserve"><value>Personal data protection</value></data>
+  <data name="Privacy_Notice_Version" xml:space="preserve"><value>Notice version: 1.0 | Effective: January 2026</value></data>
+  <data name="Privacy_WindowTitle" xml:space="preserve"><value>Privacy notice - ClinicOS</value></data>
+  <data name="Privacy_Body_Header" xml:space="preserve"><value>PRIVACY NOTICE - LFPDPPP</value></data>
+  <data name="Privacy_Body_ControllerTitle" xml:space="preserve"><value>Data controller:</value></data>
+  <data name="Privacy_Body_Controller" xml:space="preserve"><value>ClinicOS processes personal data in compliance with LFPDPPP and applicable regulations.</value></data>
+  <data name="Privacy_Body_DataTitle" xml:space="preserve"><value>Personal data collected:</value></data>
+  <data name="Privacy_Body_Data" xml:space="preserve"><value>• Demographic data&#x0a;• Contact data&#x0a;• Medical data&#x0a;• Administrative data</value></data>
+  <data name="Privacy_Body_PurposeTitle" xml:space="preserve"><value>Processing purposes:</value></data>
+  <data name="Privacy_Body_Purpose" xml:space="preserve"><value>• Clinical care and records&#x0a;• Billing and administration&#x0a;• Legal compliance&#x0a;• Security and access control</value></data>
+  <data name="Privacy_Body_ArcoTitle" xml:space="preserve"><value>ARCO rights:</value></data>
+  <data name="Privacy_Body_Arco" xml:space="preserve"><value>You may request access, rectification, cancellation, or opposition by contacting the system administrator.</value></data>
+  <data name="Privacy_Body_SecurityTitle" xml:space="preserve"><value>Security measures:</value></data>
+  <data name="Privacy_Body_Security" xml:space="preserve"><value>AES-256 encryption, role-based access, auditing, and anonymization aligned with HIPAA and LFPDPPP.</value></data>
+  <data name="Privacy_Body_RevocationTitle" xml:space="preserve"><value>Consent revocation:</value></data>
+  <data name="Privacy_Body_Revocation" xml:space="preserve"><value>You may revoke consent at any time without affecting prior lawful processing.</value></data>
+  <data name="Privacy_AcceptCheckbox" xml:space="preserve"><value>I have read and accept the privacy notice.</value></data>
+  <data name="Privacy_AcceptButton" xml:space="preserve"><value>Accept and continue</value></data>
+  <data name="Privacy_DeclineButton" xml:space="preserve"><value>Decline</value></data>
+  <data name="Page_Interop_Title" xml:space="preserve"><value>Interoperability administration</value></data>
+  <data name="Page_Interop_Config" xml:space="preserve"><value>Protocol configuration</value></data>
+  <data name="Page_Interop_Enabled" xml:space="preserve"><value>Protocol enabled</value></data>
+  <data name="Page_Interop_Endpoint" xml:space="preserve"><value>URL / endpoint</value></data>
+  <data name="Page_Interop_ApplicationEntity" xml:space="preserve"><value>Application entity (AE Title / client)</value></data>
+  <data name="Page_Interop_Settings" xml:space="preserve"><value>Additional settings (JSON)</value></data>
+  <data name="Page_Interop_Notes" xml:space="preserve"><value>Administrative notes</value></data>
+  <data name="Page_Interop_Test" xml:space="preserve"><value>Test integration</value></data>
+  <data name="Page_Interop_TestPayload" xml:space="preserve"><value>Test payload</value></data>
+  <data name="Page_Interop_MessageType" xml:space="preserve"><value>Message type / HTTP method / modality</value></data>
+  <data name="Page_Interop_MessageLog" xml:space="preserve"><value>Recent messages</value></data>
+  <data name="Page_Interop_DicomStudies" xml:space="preserve"><value>Registered DICOM studies</value></data>
+  <data name="Page_Interop_StudyUid" xml:space="preserve"><value>Study UID</value></data>
+  <data name="Page_Interop_Modality" xml:space="preserve"><value>Modality</value></data>
+  <data name="Page_Interop_ConfigSaved" xml:space="preserve"><value>Configuration saved successfully.</value></data>
+  <data name="Page_Interop_TestOk" xml:space="preserve"><value>Test succeeded</value></data>
+</root>

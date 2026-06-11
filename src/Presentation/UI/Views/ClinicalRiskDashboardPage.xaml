@@ -1,0 +1,94 @@
+<Page x:Class="OS.Presentation.UI.Views.ClinicalRiskDashboardPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Clinical Risk Dashboard">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" FontSize="24" FontWeight="Bold" Text="Clinical Risk Dashboard" Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,20">
+            <TextBox Name="PatientIdTextBox" Width="200" Margin="0,0,10,0"/>
+            <Button Content="Assess Risk" Width="100" Click="AssessRisk_Click"/>
+        </StackPanel>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- High Risk Patients -->
+            <Border Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" BorderBrush="DarkRed" BorderThickness="2" Padding="10" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock FontSize="18" FontWeight="Bold" Text="High Risk Patients" Foreground="DarkRed"/>
+                    <DataGrid Name="HighRiskPatientsGrid" AutoGenerateColumns="False" IsReadOnly="True" Height="150">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Patient ID" Binding="{Binding PatientId}" Width="120"/>
+                            <DataGridTextColumn Header="Risk Type" Binding="{Binding RiskType}" Width="120"/>
+                            <DataGridTextColumn Header="Risk Level" Binding="{Binding RiskLevel}" Width="100"/>
+                            <DataGridTextColumn Header="Score" Binding="{Binding Score}" Width="80"/>
+                            <DataGridTextColumn Header="Calculated At" Binding="{Binding CalculatedAt, StringFormat=yyyy-MM-dd HH:mm}" Width="150"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </StackPanel>
+            </Border>
+
+            <!-- Cardiovascular Risk -->
+            <Border Grid.Row="1" Grid.Column="0" BorderBrush="Blue" BorderThickness="2" Padding="10" Margin="0,0,5,10">
+                <StackPanel>
+                    <TextBlock FontSize="16" FontWeight="Bold" Text="Cardiovascular Risk"/>
+                    <TextBlock Name="CardiovascularRiskText" FontSize="32" FontWeight="Bold" Text="N/A" HorizontalAlignment="Center" Margin="0,10"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Metabolic Risk -->
+            <Border Grid.Row="1" Grid.Column="1" BorderBrush="Purple" BorderThickness="2" Padding="10" Margin="5,0,0,10">
+                <StackPanel>
+                    <TextBlock FontSize="16" FontWeight="Bold" Text="Metabolic Risk"/>
+                    <TextBlock Name="MetabolicRiskText" FontSize="32" FontWeight="Bold" Text="N/A" HorizontalAlignment="Center" Margin="0,10"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Abandonment Risk -->
+            <Border Grid.Row="2" Grid.Column="0" BorderBrush="Orange" BorderThickness="2" Padding="10" Margin="0,0,5,10">
+                <StackPanel>
+                    <TextBlock FontSize="16" FontWeight="Bold" Text="Abandonment Risk"/>
+                    <TextBlock Name="AbandonmentRiskText" FontSize="32" FontWeight="Bold" Text="N/A" HorizontalAlignment="Center" Margin="0,10"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Surgical Risk -->
+            <Border Grid.Row="2" Grid.Column="1" BorderBrush="Green" BorderThickness="2" Padding="10" Margin="5,0,0,10">
+                <StackPanel>
+                    <TextBlock FontSize="16" FontWeight="Bold" Text="Surgical Risk"/>
+                    <TextBlock Name="SurgicalRiskText" FontSize="32" FontWeight="Bold" Text="N/A" HorizontalAlignment="Center" Margin="0,10"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Risk Factors Details -->
+            <Border Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" BorderBrush="Gray" BorderThickness="2" Padding="10">
+                <StackPanel>
+                    <TextBlock FontSize="16" FontWeight="Bold" Text="Risk Factors Details" Margin="0,0,0,10"/>
+                    <DataGrid Name="RiskFactorsGrid" AutoGenerateColumns="False" IsReadOnly="True" Height="200">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Factor" Binding="{Binding Key}" Width="*"/>
+                            <DataGridTextColumn Header="Value" Binding="{Binding Value}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Page>

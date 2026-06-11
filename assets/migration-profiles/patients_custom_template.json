@@ -1,0 +1,12 @@
+{
+  "id": "patients_custom_template",
+  "displayName": "Custom patients template (edit table/columns)",
+  "entityType": "Patients",
+  "sourceTable": "your_patients_table",
+  "sourceColumns": [
+    "first_name",
+    "last_name",
+    "date_of_birth",
+    "cedula"
+  ]
+}

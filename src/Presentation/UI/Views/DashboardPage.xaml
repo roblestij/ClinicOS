@@ -1,0 +1,46 @@
+<Page x:Class="OS.Presentation.UI.Views.DashboardPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Page_Dashboard_Title">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="HeaderText" Tag="Page_Dashboard_Title" FontSize="28" FontWeight="Bold"/>
+
+        <UniformGrid Grid.Row="1" Columns="4" Margin="0,16,0,0">
+            <Border Background="#FFF4F4F4" Padding="18" Margin="4">
+                <StackPanel>
+                    <TextBlock Tag="Page_Dashboard_HighRisk" FontSize="12" Opacity="0.7"/>
+                    <TextBlock x:Name="HighRiskValue" Text="0" FontSize="28" FontWeight="Bold"/>
+                </StackPanel>
+            </Border>
+            <Border Background="#FFF4F4F4" Padding="18" Margin="4">
+                <StackPanel>
+                    <TextBlock Tag="Page_Dashboard_FollowUps" FontSize="12" Opacity="0.7"/>
+                    <TextBlock x:Name="PendingFollowUpsValue" Text="0" FontSize="28" FontWeight="Bold"/>
+                </StackPanel>
+            </Border>
+            <Border Background="#FFF4F4F4" Padding="18" Margin="4">
+                <StackPanel>
+                    <TextBlock Tag="Page_Dashboard_ActiveAlerts" FontSize="12" Opacity="0.7"/>
+                    <TextBlock x:Name="ActiveAlertsValue" Text="0" FontSize="28" FontWeight="Bold"/>
+                </StackPanel>
+            </Border>
+            <Border Background="#FFF4F4F4" Padding="18" Margin="4">
+                <StackPanel>
+                    <TextBlock Tag="Page_Dashboard_NoControl" FontSize="12" Opacity="0.7"/>
+                    <TextBlock x:Name="NoControlValue" Text="0" FontSize="28" FontWeight="Bold"/>
+                </StackPanel>
+            </Border>
+        </UniformGrid>
+
+        <StackPanel Grid.Row="2" Margin="0,24,0,0">
+            <TextBlock x:Name="RecentAlertsHeader" Tag="Page_Dashboard_RecentAlerts" FontSize="18" FontWeight="SemiBold"/>
+            <DataGrid x:Name="RecentAlertsGrid" AutoGenerateColumns="False" IsReadOnly="True" Margin="0,12,0,0" Height="340" Loaded="RecentAlertsGrid_Loaded"/>
+        </StackPanel>
+    </Grid>
+</Page>

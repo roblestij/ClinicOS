@@ -1,0 +1,1 @@
+"%CD%\pgAdmin 4\runtime\pgAdmin4.exe"

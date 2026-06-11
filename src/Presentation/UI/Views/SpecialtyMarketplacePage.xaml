@@ -1,0 +1,62 @@
+<Page x:Class="OS.Presentation.UI.Views.SpecialtyMarketplacePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Specialty Marketplace">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" FontSize="24" FontWeight="Bold" Text="Specialty Marketplace" Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,20">
+            <Button Content="Refresh" Width="100" Margin="0,0,10,0" Click="Refresh_Click"/>
+            <Button Content="Import Package" Width="120" Margin="0,0,10,0" Click="ImportPackage_Click"/>
+        </StackPanel>
+
+        <TabControl Grid.Row="2">
+            <TabItem Header="Installed Specialties">
+                <DataGrid Name="InstalledSpecialtiesGrid" AutoGenerateColumns="False" IsReadOnly="True">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="*"/>
+                        <DataGridTextColumn Header="Specialty Code" Binding="{Binding SpecialtyCode}" Width="120"/>
+                        <DataGridTextColumn Header="Version" Binding="{Binding Version}" Width="80"/>
+                        <DataGridTextColumn Header="Installed At" Binding="{Binding CreatedAt, StringFormat=yyyy-MM-dd}" Width="100"/>
+                        <DataGridCheckBoxColumn Header="Certified" Binding="{Binding IsCertified}" Width="80"/>
+                        <DataGridTemplateColumn Header="Actions" Width="150">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal">
+                                        <Button Content="Upgrade" Width="60" Margin="0,0,5,0" Click="Upgrade_Click"/>
+                                        <Button Content="Uninstall" Width="60" Click="Uninstall_Click"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+
+            <TabItem Header="Available Specialties">
+                <DataGrid Name="AvailableSpecialtiesGrid" AutoGenerateColumns="False" IsReadOnly="True">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="*"/>
+                        <DataGridTextColumn Header="Specialty Code" Binding="{Binding SpecialtyCode}" Width="120"/>
+                        <DataGridTextColumn Header="Version" Binding="{Binding Version}" Width="80"/>
+                        <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*"/>
+                        <DataGridCheckBoxColumn Header="Certified" Binding="{Binding IsCertified}" Width="80"/>
+                        <DataGridTemplateColumn Header="Actions" Width="100">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Button Content="Install" Width="80" Click="Install_Click"/>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Page>

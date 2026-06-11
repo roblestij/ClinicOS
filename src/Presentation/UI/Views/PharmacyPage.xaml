@@ -1,0 +1,76 @@
+<Page x:Class="OS.Presentation.UI.Views.PharmacyPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="800"
+      Title="Farmacia">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Módulo de Farmacia" FontSize="24" FontWeight="SemiBold" Margin="0,0,0,20"/>
+
+        <TabControl Grid.Row="1">
+            <TabItem Header="Inventario">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    
+                    <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+                        <ui:Button x:Name="RefreshInventoryButton" Content="Actualizar Inventario" Icon="ArrowClockwise24" Click="RefreshInventoryButton_Click"/>
+                        <ui:Button x:Name="EntryButton" Content="Entrada" Icon="AddCircle24" Margin="8,0,0,0" Click="EntryButton_Click"/>
+                        <ui:Button x:Name="ExitButton" Content="Salida" Icon="SubtractCircle24" Margin="8,0,0,0" Click="ExitButton_Click"/>
+                    </StackPanel>
+
+                    <DataGrid Grid.Row="1" x:Name="InventoryGrid" AutoGenerateColumns="False" IsReadOnly="True">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Código" Binding="{Binding MedicationCode}"/>
+                            <DataGridTextColumn Header="Nombre" Binding="{Binding MedicationName}"/>
+                            <DataGridTextColumn Header="Concentración" Binding="{Binding Concentration}"/>
+                            <DataGridTextColumn Header="Stock" Binding="{Binding CurrentStock}"/>
+                            <DataGridTextColumn Header="Mínimo" Binding="{Binding MinStock}"/>
+                            <DataGridTextColumn Header="Unidad" Binding="{Binding Unit}"/>
+                            <DataGridTextColumn Header="Vencimiento" Binding="{Binding NextExpirationDate, StringFormat=\{0:dd/MM/yyyy\}}"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Surtido de Recetas">
+                <Grid Margin="10">
+                    <DataGrid x:Name="DispensingGrid" AutoGenerateColumns="False" IsReadOnly="True">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Receta" Binding="{Binding MedicalRecordId}" Width="220"/>
+                            <DataGridTextColumn Header="Cantidad" Binding="{Binding QuantityDispensed}" Width="100"/>
+                            <DataGridTextColumn Header="Prescrita" Binding="{Binding QuantityPrescribed}" Width="100"/>
+                            <DataGridTextColumn Header="Estado" Binding="{Binding Status}" Width="140"/>
+                            <DataGridTextColumn Header="Surtido" Binding="{Binding DispensedAt, StringFormat=\{0:g\}}" Width="160"/>
+                            <DataGridTextColumn Header="Nota" Binding="{Binding NoteToDoctor}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Movimientos">
+                <Grid Margin="10">
+                    <DataGrid x:Name="MovementsGrid" AutoGenerateColumns="False" IsReadOnly="True">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Fecha" Binding="{Binding CreatedAt, StringFormat=\{0:g\}}" Width="160"/>
+                            <DataGridTextColumn Header="Tipo" Binding="{Binding MovementType}" Width="100"/>
+                            <DataGridTextColumn Header="Cantidad" Binding="{Binding Quantity}" Width="90"/>
+                            <DataGridTextColumn Header="Referencia" Binding="{Binding ReferenceDocument}" Width="180"/>
+                            <DataGridTextColumn Header="Justificación" Binding="{Binding JustificationText}" Width="*"/>
+                            <DataGridTextColumn Header="Hash" Binding="{Binding MovementHash}" Width="220"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Page>

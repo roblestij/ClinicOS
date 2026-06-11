@@ -1,0 +1,17 @@
+﻿CLINICOS - REPORTE DE SEGURIDAD BÃSICO
+Fecha: 2026-05-28 17:04:19
+Ruta del proyecto: c:\Users\JuniorR85\Desktop\ClinicOS
+
+=== RESUMEN ===
+Total de verificaciones: 3
+Pasadas: 2
+Advertencias: 1
+Fallidas: 0
+
+=== DETALLES ===
+[PASS] Permisos - VerificaciÃ³n de permisos de archivos .exe
+    Permisos de archivos correctos
+[PASS] Integridad - VerificaciÃ³n de hash SHA256 del ejecutable
+    Hash: 61D40948190281DC4C0A5580CF50B91D822B074E1EF59ABF13AC2F6E28174AA9
+[WARN] Licencia - VerificaciÃ³n de archivos de licencia
+    No se encontraron archivos de licencia en certificates/

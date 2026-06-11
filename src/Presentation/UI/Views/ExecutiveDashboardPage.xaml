@@ -1,0 +1,19 @@
+<Page x:Class="OS.Presentation.UI.Views.ExecutiveDashboardPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      Title="ExecutiveDashboard">
+    <Grid>
+        <ScrollViewer>
+            <StackPanel Margin="24">
+                <ui:CardControl>
+                    <StackPanel>
+                        <TextBlock Text="Executive Dashboard" FontSize="24" FontWeight="SemiBold" Margin="0,0,0,16"/>
+                        <TextBlock Text="Operational, financial, and productivity metrics" Margin="0,0,0,8"/>
+                        <ui:Button Content="Generate Report" Appearance="Primary"/>
+                    </StackPanel>
+                </ui:CardControl>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

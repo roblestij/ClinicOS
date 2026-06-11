@@ -1,0 +1,132 @@
+<Page x:Class="OS.Presentation.UI.Views.ReceptionPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      Title="Reception"
+      Loaded="Page_Loaded">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Tag="Page_Reception_Title"
+                FontSize="24"
+                FontWeight="Bold"
+                Margin="0,0,0,10"/>
+
+        <StackPanel Grid.Row="1"
+                Orientation="Horizontal"
+                Margin="0,0,0,15"
+                VerticalAlignment="Center">
+            <ui:TextBox x:Name="PatientSearchBox"
+                    Width="220"
+                    PlaceholderText="Patient name or ID"
+                    Margin="0,0,10,0"/>
+            <DatePicker x:Name="AppointmentDatePicker"
+                    Width="160"
+                    Margin="0,0,10,0"/>
+            <ui:Button x:Name="SearchAppointmentsButton"
+                    Content="Search"
+                    Tag="Common_Load"
+                    Click="SearchAppointmentsButton_Click"
+                    Margin="0,0,10,0"/>
+            <ui:Button x:Name="RefreshAppointmentsButton"
+                    Content="Refresh"
+                    Tag="Common_Refresh"
+                    Click="RefreshAppointmentsButton_Click"/>
+        </StackPanel>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="280"/>
+            </Grid.ColumnDefinitions>
+
+            <DataGrid x:Name="AppointmentsGrid"
+                    Grid.Column="0"
+                    AutoGenerateColumns="False"
+                    Margin="0,0,10,0"
+                    SelectionMode="Single"
+                    SelectionUnit="FullRow"
+                    SelectionChanged="AppointmentsGrid_SelectionChanged">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Appointment ID"
+                            Binding="{Binding Id}"
+                            Width="120"/>
+                    <DataGridTextColumn Header="Patient"
+                            Binding="{Binding Patient.FullName}"
+                            Width="160"/>
+                    <DataGridTextColumn Header="Doctor"
+                            Binding="{Binding Doctor.FullName}"
+                            Width="160"/>
+                    <DataGridTextColumn Header="Date"
+                            Binding="{Binding AppointmentDate, StringFormat=yyyy-MM-dd HH:mm}"
+                            Width="160"/>
+                    <DataGridTextColumn Header="Status"
+                            Binding="{Binding Status}"
+                            Width="110"/>
+                    <DataGridTextColumn Header="Reason"
+                            Binding="{Binding Reason}"
+                            Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <StackPanel Grid.Column="1"
+                    Orientation="Vertical">
+                <TextBlock Text="Reception actions"
+                        FontWeight="SemiBold"
+                        Margin="0,0,0,10"/>
+                <ui:Button x:Name="ViewPatientButton"
+                        Content="View patient"
+                        Tag="Page_Reception_ViewPatient"
+                        Margin="0,0,0,10"
+                        Click="ViewPatientButton_Click"/>
+                <ui:Button x:Name="MarkCompleteButton"
+                        Content="Mark completed"
+                        Tag="Page_Reception_Complete"
+                        Margin="0,0,0,10"
+                        Click="MarkCompleteButton_Click"/>
+                <ui:TextBox x:Name="CancelReasonTextBox"
+                        PlaceholderText="Cancellation reason"
+                        Height="80"
+                        AcceptsReturn="True"
+                        TextWrapping="Wrap"
+                        Margin="0,0,0,10"/>
+                <ui:Button x:Name="CancelAppointmentButton"
+                        Content="Cancel appointment"
+                        Tag="Common_Cancel"
+                        Margin="0,0,0,10"
+                        Click="CancelAppointmentButton_Click"/>
+                <Separator Margin="0,10,0,10"/>
+                <TextBlock Text="Selected appointment"
+                        FontWeight="SemiBold"
+                        Margin="0,0,0,10"/>
+                <TextBlock x:Name="SelectedAppointmentSummary"
+                        Text="Select an appointment to see details."
+                        TextWrapping="Wrap"/>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="3"
+                Orientation="Horizontal"
+                HorizontalAlignment="Right"
+                Margin="0,15,0,0">
+            <TextBlock Text="Total:"
+                    FontWeight="Bold"
+                    Margin="0,0,15,0"/>
+            <TextBlock x:Name="TotalAppointmentsLabel"
+                    Text="0"/>
+            <TextBlock Text="Scheduled:"
+                    FontWeight="Bold"/>
+            <TextBlock x:Name="ScheduledCountLabel"
+                    Text="0"/>
+            <TextBlock Text="Completed:"
+                    FontWeight="Bold"/>
+            <TextBlock x:Name="CompletedCountLabel"
+                    Text="0"/>
+        </StackPanel>
+    </Grid>
+</Page>
